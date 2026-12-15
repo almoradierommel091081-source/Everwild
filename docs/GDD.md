@@ -1,6 +1,6 @@
 # Everwild — Game Design Document
 
-**Status:** Draft v0.5
+**Status:** Draft v0.6
 **Platform:** Android and iOS
 **Document owner:** Everwild team
 **Last updated:** December 15, 2026
@@ -23,7 +23,7 @@ The continent is **one seamless open world**. The player moves between natural e
 The player discovers creatures, earns their trust, and builds a small team. Everwild uses the **Hybrid Bonding and Recruitment System** for creature collection. See Section 9.
 Creatures help the player explore, solve environmental puzzles, fight enemies, and restore damaged parts of the world.
 
-Creatures belong to **six elements**: **Ember, Tide, Bloom, Terra, Zephyr, and Aether**. The first release has 18 original creatures. See Section 11 and Section 12.
+Creatures belong to **six elements**: **Ember, Tide, Bloom, Terra, Zephyr, and Aether**. The first release has 18 original creatures: 15 single-element creatures and 3 dual-element creatures. See Section 11 and Section 12.
 
 The full continent is the long-term goal. The first playable version covers one region of it. See Section 18.
 
@@ -309,7 +309,12 @@ These example ideas are for discussion only. They are **not final**:
 
 **Creature roster**
 
-The first-release roster is defined in Section 12: 18 original creatures, made of 15 single-element creatures and 3 dual-element creatures. Individual creature names, species, abilities, and designs are **not approved yet**. All previously suggested creature names, species, and abilities are provisional concepts, not canon.
+The first-release roster is defined in Section 12: 18 original creatures, made of 15 single-element creatures and 3 dual-element creatures.
+
+- **Single-element creatures (15):** Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, and Aether 2.
+- **Dual-element creatures (3):** Ember + Zephyr, Tide + Aether, and Bloom + Terra.
+
+Individual creature names, species, abilities, and designs are **not approved yet**. All previously suggested creature names, species, and abilities are provisional concepts, not canon.
 
 **Collection rules to avoid in the first release**
 
@@ -379,13 +384,13 @@ All elements should have useful applications in combat, exploration, and world r
 
 - Most creatures have one primary element.
 - Only a small minority have two elements. In the first release, 3 of the 18 creatures are dual-element. See Section 12.
+- The three dual-element combinations in the first release are Ember + Zephyr, Tide + Aether, and Bloom + Terra.
 - Dual-element creatures have a primary element and a secondary element.
 - Dual-element creatures should provide distinctive interactions. They are **not** automatically more powerful than single-element creatures.
 - Single-element creatures must remain valuable and viable.
 
 **Open element details [IDEA — NEEDS APPROVAL]**
 
-- Which elements pair together in the 3 dual-element creatures.
 - How a primary element and a secondary element differ in gameplay.
 - How a creature's element is shown on the creature and in the journal.
 - The names, icons, and colors used to show each element in the game.
@@ -401,32 +406,43 @@ All elements should have useful applications in combat, exploration, and world r
 | Target roster | 18 original creatures |
 | Single-element creatures | 15 |
 | Dual-element creatures | 3 exceptional creatures |
-| Distribution | Three single-element creatures associated with each element |
 | Elements | Ember, Tide, Bloom, Terra, Zephyr, and Aether |
+
+**Single-element distribution — DECIDED**
+
+| Element | Number |
+|---|---:|
+| Ember | 3 |
+| Tide | 3 |
+| Bloom | 3 |
+| Terra | 2 |
+| Zephyr | 2 |
+| Aether | 2 |
+| Total | 15 |
+
+**Dual-element combinations — DECIDED**
+
+There are three planned dual-element creatures:
+
+1. Ember + Zephyr
+2. Tide + Aether
+3. Bloom + Terra
+
+These combinations are approved as the distribution plan. Individual names, species, personalities, abilities, rarity, and recruitment conditions remain undecided.
 
 **Roster table (design slots only)**
 
 All 18 creatures are **not designed yet**. This table lists the element slots from the approved decisions. It does not assign names, species, abilities, or rarity.
 
 | Element | Single-element slots | Dual-element slots |
-|---|---|---|
-| Ember | 3 | — |
-| Tide | 3 | — |
-| Bloom | 3 | — |
-| Terra | 3 | — |
-| Zephyr | 3 | — |
-| Aether | 3 | — |
-| Dual-element (any pair) | — | 3 exceptional creatures |
-
-**Number check — needs review [NEEDS APPROVAL]**
-
-The approved numbers do not fully match each other:
-
-- The approved target is 18 creatures: 15 single-element and 3 dual-element.
-- The approved distribution is three single-element creatures for each of the six elements. Six elements × three creatures = 18 single-element creatures. Together with 3 dual-element creatures, this gives 21 creatures.
-- 18 creatures with 15 single-element creatures gives an average of 2.5 single-element creatures per element, not 3.
-
-The team must confirm which numbers are correct before roster design starts. This document does not choose one.
+|---|---:|---|
+| Ember | 3 | Ember + Zephyr: 1 |
+| Tide | 3 | Tide + Aether: 1 |
+| Bloom | 3 | Bloom + Terra: 1 |
+| Terra | 2 | — |
+| Zephyr | 2 | — |
+| Aether | 2 | — |
+| Total | 15 | 3 |
 
 **Roster design rules — DECIDED**
 
@@ -438,14 +454,12 @@ The team must confirm which numbers are correct before roster design starts. Thi
 
 **Open roster details [IDEA — NEEDS APPROVAL]**
 
-- Names, species, and visual concepts for all 18 creatures.
-- Resolution of the number check above.
-- Which elements the 3 dual-element creatures combine.
+- Names, species, visual concepts, and personalities for all 18 creatures.
 - Individual abilities, combat roles, and exploration and restoration uses for each creature.
 - Rarity assignments for each creature.
 - Recruitment approach (Bonding and Friendship or Special Recruitment) and conditions for each creature.
 - The starter creature, if the first release has one.
-- Body types, personalities, and preferences for each creature. See Section 16 for anatomy direction.
+- Body types and preferences for each creature. See Section 16 for anatomy direction.
 
 ---
 
@@ -697,7 +711,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 | Feature | Target |
 |---|---|
 | Playable area | One region of the continent. This is a slice of the seamless open world, not the full continent. |
-| Creatures | 18 original creatures: 15 single-element and 3 dual-element (Section 12). The roster number check in Section 12 needs approval. **[IDEA — NEEDS APPROVAL]** |
+| Creatures | 18 original creatures: 15 single-element (Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, Aether 2) and 3 dual-element (Ember + Zephyr, Tide + Aether, Bloom + Terra). See Section 12. |
 | Elements | Six elements: Ember, Tide, Bloom, Terra, Zephyr, and Aether (Section 11) |
 | Creature art, anatomy, and animation | Premium Stylized Fantasy 3D; balanced proportions; animations that respect anatomy, weight, and movement style (Section 16) |
 | Enemy types | A small number (target: three to four) |
@@ -762,7 +776,7 @@ This section separates **finalized design decisions** from **unresolved implemen
 | Creature acquisition | Hybrid Bonding and Recruitment System (Bonding and Friendship, and Special Recruitment) | 9 |
 | Elemental system | Six elements: Ember, Tide, Bloom, Terra, Zephyr, and Aether. Situational interactions, not a rigid weakness chart. Elemental effectiveness depends on individual abilities, enemy behavior, and environmental circumstances. All elements have uses in combat, exploration, and world restoration. | 11 |
 | Creature element identities | Most creatures have one primary element. A small minority have two elements, with a primary and a secondary element. Dual-element creatures give distinctive interactions, not automatically greater power. Single-element creatures stay valuable and viable. | 11 |
-| Roster targets | Target of 18 original creatures: 15 single-element and 3 dual-element. Three single-element creatures per element. The numbers need review (see Section 12). | 12 |
+| Roster targets | Target of 18 original creatures: 15 single-element and 3 dual-element. Single-element distribution: Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, Aether 2. Dual-element combinations: Ember + Zephyr, Tide + Aether, Bloom + Terra. | 12 |
 
 **Unresolved implementation details [IDEA — NEEDS APPROVAL]**
 
@@ -772,30 +786,28 @@ This section separates **finalized design decisions** from **unresolved implemen
 | 2 | Size of the first playable region and the full continent | Open |
 | 3 | Environments (biomes) for the first playable region | Open |
 | 4 | Technical approach for seamless travel (background loading, world streaming, level of detail, mobile optimization) | Open — under investigation |
-| 5 | Roster number check: 15 single-element creatures compared with three single-element creatures per element | Open |
-| 6 | Names, species, visual concepts, and personalities for the 18 creatures | Open |
-| 7 | Which elements the 3 dual-element creatures combine | Open |
-| 8 | Individual abilities, combat roles, and exploration and restoration uses for each creature | Open |
-| 9 | Exact rules for situational elemental interactions, and how the game shows them to the player | Open |
-| 10 | Element icons, colors, and how elements appear on creatures and in the journal | Open |
-| 11 | Whether enemies also use the six elements | Open |
-| 12 | Rarity assignments for each creature | Open |
-| 13 | Recruitment approach and conditions for each creature | Open |
-| 14 | Starter creature, if the first release has one | Open |
-| 15 | Bonding method, bonding levels, and how trust is shown | Open |
-| 16 | Number of creatures the player can carry, and how the companion is chosen | Open |
-| 17 | Whether creatures evolve or change form | Open |
-| 18 | Guardian and creature progression numbers and rewards | Open |
-| 19 | Enemy concepts | Open |
-| 20 | Combat controls: attack, dodge, and ability buttons | Open |
-| 21 | Companion behaviour and switching during combat | Open |
-| 22 | Combat balance values: health, damage, cooldowns, and timings | Open |
-| 23 | Detailed art style beyond Premium Stylized Fantasy 3D, color palette, and audio style | Open |
-| 24 | Guardian character style, and how the Great Withering looks and feels | Open |
-| 25 | Specific creature designs, material details, and elemental effect designs | Open |
-| 26 | Animation details: number of animations per creature, rigging method, and animation budgets for mobile | Open |
-| 27 | Story details and the cause of the Great Withering | Open |
-| 28 | Target age rating | Open |
+| 5 | Names, species, visual concepts, and personalities for the 18 creatures | Open |
+| 6 | Individual abilities, combat roles, and exploration and restoration uses for each creature | Open |
+| 7 | Exact rules for situational elemental interactions, and how the game shows them to the player | Open |
+| 8 | Element icons, colors, and how elements appear on creatures and in the journal | Open |
+| 9 | Whether enemies also use the six elements | Open |
+| 10 | Rarity assignments for each creature | Open |
+| 11 | Recruitment approach and conditions for each creature | Open |
+| 12 | Starter creature, if the first release has one | Open |
+| 13 | Bonding method, bonding levels, and how trust is shown | Open |
+| 14 | Number of creatures the player can carry, and how the companion is chosen | Open |
+| 15 | Whether creatures evolve or change form | Open |
+| 16 | Guardian and creature progression numbers and rewards | Open |
+| 17 | Enemy concepts | Open |
+| 18 | Combat controls: attack, dodge, and ability buttons | Open |
+| 19 | Companion behaviour and switching during combat | Open |
+| 20 | Combat balance values: health, damage, cooldowns, and timings | Open |
+| 21 | Detailed art style beyond Premium Stylized Fantasy 3D, color palette, and audio style | Open |
+| 22 | Guardian character style, and how the Great Withering looks and feels | Open |
+| 23 | Specific creature designs, material details, and elemental effect designs | Open |
+| 24 | Animation details: number of animations per creature, rigging method, and animation budgets for mobile | Open |
+| 25 | Story details and the cause of the Great Withering | Open |
+| 26 | Target age rating | Open |
 
 ---
 
@@ -808,3 +820,4 @@ This section separates **finalized design decisions** from **unresolved implemen
 | v0.3 | December 15, 2026 | Finalized one seamless open world across one enormous fantasy continent. |
 | v0.4 | December 15, 2026 | Finalized the Hybrid Bonding and Recruitment System for creature collection. Marked the stylized, polished 3D visual direction as decided. Added this version history. |
 | v0.5 | December 15, 2026 | Finalized the six-element system with situational interactions, creature element identities, the 18-creature roster targets, Premium Stylized Fantasy 3D creature art direction, balanced-proportion anatomy, and animation rules. Flagged a roster number check for approval. Split the decisions section into finalized decisions and unresolved implementation details. |
+| v0.6 | December 15, 2026 | Resolved the roster number check. Finalized the first-release roster distribution: 15 single-element creatures (Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, Aether 2) and 3 dual-element creatures (Ember + Zephyr, Tide + Aether, Bloom + Terra). Removed the mismatch warning. |
