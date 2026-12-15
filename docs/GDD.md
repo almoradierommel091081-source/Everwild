@@ -1,6 +1,6 @@
 # Everwild — Game Design Document
 
-**Status:** Draft v0.1
+**Status:** Draft v0.2
 **Platform:** Android and iOS
 **Document owner:** Everwild team
 **Last updated:** December 15, 2026
@@ -58,7 +58,7 @@ The player becomes a **guardian** who helps the world recover.
 Everwild is a **3D creature-collecting fantasy RPG** with exploration and light puzzle solving.
 
 - **Creature collecting:** Find, catch, and raise creatures.
-- **Turn-based or real-time combat:** The combat model is not chosen yet. See Section 11. **[IDEA — NEEDS APPROVAL]**
+- **Real-time combat:** The player fights directly in the world with a companion creature. See Section 11.
 - **Exploration-adventure:** Movement, discovery, and environmental puzzles.
 - **RPG progression:** Levels, abilities, and upgrades for the guardian and creatures.
 
@@ -97,7 +97,7 @@ The world is not a war zone. It is a place that lost its balance, and the player
 **Secondary audience**
 
 - RPG fans who enjoy collecting, team building, and world restoration.
-- Parents and guardians who look for non-violent fantasy games. **[ASSUMPTION]**
+- Parents and guardians who look for fantasy games with mild, stylized combat. **[ASSUMPTION]**
 
 **Age rating goal**
 
@@ -133,7 +133,8 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 | Interact / talk | Button near the player or item of interest |
 | Call or switch creature | Creature button |
 | Use creature ability | Ability button |
-| Attack (if combat is real-time) | Attack button |
+| Attack | Attack button |
+| Dodge | Dodge button **[IDEA — NEEDS APPROVAL]** |
 | Open menu | Menu button |
 
 **Control rules**
@@ -141,6 +142,7 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 - Buttons should be easy to reach with the thumbs.
 - The player can change button size and position in the settings. **[IDEA — NEEDS APPROVAL]**
 - Controls must be simple. Avoid too many buttons on screen at once.
+- Combat controls must work well on touchscreens. See Section 11.
 - A short guided tutorial teaches movement, camera, and the first creature.
 
 ---
@@ -214,7 +216,8 @@ Each creature should be memorable, useful, and linked to a place in the world.
 
 - The player weakens or calms a wild creature, then uses a catching tool or action. **[IDEA — NEEDS APPROVAL]**
 - Creatures live in places that make sense. For example, a creature linked to water lives near water.
-- The player can keep a small active team. The team size is not set yet. **[IDEA — NEEDS APPROVAL]**
+- One companion creature fights alongside the guardian in combat. See Section 11.
+- The player can also keep other collected creatures. The total team size is not set yet. **[IDEA — NEEDS APPROVAL]**
 - Collected creatures are recorded in a creature journal. The journal shows basic facts and where the creature was found. **[ASSUMPTION]**
 - Some creatures need a specific ability to reach. This links collection to exploration.
 
@@ -258,6 +261,8 @@ Every creature should have **meaningful abilities**. Each ability should help th
 - Abilities used in the world should have a short cooldown or a clear limit. **[ASSUMPTION]**
 - Restoring the world should use creature abilities, not only quest items. **[IDEA — NEEDS APPROVAL]**
 - The team must make sure the player cannot get stuck. There must always be another way to solve a problem. **[ASSUMPTION]**
+- In real-time combat, the player activates creature abilities during the fight. See Section 11.
+- Every creature must have a distinct combat role and combat abilities. The final combat roles are not designed yet. **[IDEA — NEEDS APPROVAL]**
 
 ---
 
@@ -272,25 +277,63 @@ Combat is a basic part of the first release. It supports exploration and creatur
 - Creature choice matters. Different creatures are good against different enemies.
 - Short battles that fit mobile play sessions.
 
-**Combat model — not chosen yet [IDEA — NEEDS APPROVAL]**
+**Combat model — DECIDED: real-time combat**
 
-Two main options are on the table:
+The team has selected **real-time combat**. This decision replaces the earlier turn-based proposal. Turn-based combat is no longer part of the design.
 
-| Option | Description | Pros | Cons |
-|---|---|---|---|
-| Turn-based | The player and the enemy take turns. The player picks an action for the creature. | Clear, easy on touch screens, good for short sessions | Slower pace |
-| Real-time | The player moves and attacks freely. | More action, fits free camera movement | Harder to control on touch screens |
+**Combat principles (approved)**
 
-The team must pick one model before combat design starts.
+1. **Direct control.** The player directly controls their character (the guardian) during combat.
+2. **Companion creature.** A companion creature fights alongside the player.
+3. **Creature abilities.** The player can activate creature abilities during combat.
+4. **Skill focus.** Combat emphasizes movement, timing, dodging, positioning, and ability selection.
+5. **Distinct roles.** Every creature should have a distinct combat role and abilities.
+6. **Touchscreen first.** Controls must be designed for touchscreens on Android and iOS, with mobile-friendly movement and accessible combat buttons.
+7. **Small-team friendly.** The combat system must be achievable for a small development team. Keep the rules small, clear, and easy to test.
 
-**Combat rules (for either model)**
+**Draft combat flow [IDEA — NEEDS APPROVAL]**
 
-- The player controls a small active team of creatures. **[ASSUMPTION]**
-- Creatures have a small set of actions: a basic attack, an ability, and a support action. **[ASSUMPTION]**
+This is a proposal for how a fight can work. It is not approved yet.
+
+1. The player meets an enemy while exploring.
+2. Combat starts. The player moves, attacks, dodges, and positions the guardian. The companion creature fights alongside.
+3. The player selects and activates creature abilities at the right time.
+4. The fight ends when the enemy is defeated or the player retreats or falls.
+
+**Combat controls on touchscreens — not final [IDEA — NEEDS APPROVAL]**
+
+- The player moves with the left virtual stick from Section 6.2.
+- Combat needs clear buttons for attack, dodge, and creature abilities.
+- The number, size, and layout of these buttons are not decided yet.
+- Buttons must be easy to reach with the thumbs and large enough to press during action.
+- Buttons should have clear icons and clear visual feedback.
+- Players should be able to change button size and position. This helps players with different hand sizes and needs.
+- The camera from Section 6.1 must still work during combat without blocking the buttons.
+
+**Combat implementation details — open [IDEA — NEEDS APPROVAL]**
+
+The following details are not approved yet. Do not treat them as final.
+
+- The exact attack and dodge controls.
+- The number and layout of ability buttons.
+- Whether combat starts in the open world or in a separate combat space.
+- How the companion creature acts: automatic actions, player commands, or both.
+- Whether the player can switch the companion creature during combat.
+- How much the guardian fights directly compared with the companion creature.
+- Enemy behaviours, attack patterns, and movement.
+- Balance values: health, damage, cooldowns, speeds, and timing windows.
+- How losing a fight works. For example, the player returns to a safe point. **[ASSUMPTION]**
+- How the companion creature recovers after a fight. **[ASSUMPTION]**
+
+**Combat design rules**
+
+- Keep the rule set small. A small team must be able to build, test, and balance it.
+- Prefer a few clear, readable actions over many complex systems.
+- Every creature must have a distinct combat role. The six combat roles are not designed yet.
 - Enemies are creatures or forces damaged by the Great Withering. **[IDEA — NEEDS APPROVAL]**
 - The player can see enemy strength before a fight starts. **[IDEA — NEEDS APPROVAL]**
-- Losing a battle should not be too harsh. For example, the player returns to a safe point. **[IDEA — NEEDS APPROVAL]**
-- Defeated creatures recover after a short rest or at a safe point. **[ASSUMPTION]**
+- Combat must stay readable on a phone screen. The player must see the guardian, the companion, the enemy, and danger warnings clearly. **[ASSUMPTION]**
+- Combat should fit short mobile play sessions.
 
 **Enemy types — first region**
 
@@ -428,7 +471,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 | Creatures | Six original creatures |
 | Enemy types | A small number (target: three to four) |
 | Story | One short questline |
-| Combat | Basic combat |
+| Combat | Basic real-time combat with the guardian and a companion creature (Section 11) |
 | Collection | Basic creature collection and a simple journal |
 | Progression | Simple progression for the guardian and creatures |
 | Saving | Save and load progress |
@@ -449,6 +492,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 - Do not add features that are not needed to prove the core loop.
 - The first release must be finishable and stable before new features are added.
 - Every feature in the table above needs a clear owner and a test plan before production starts. **[IDEA — NEEDS APPROVAL]**
+- Combat in the first release uses the real-time model in Section 11. Turn-based combat is not in scope.
 
 ---
 
@@ -472,12 +516,16 @@ The team must decide these items before production design is final:
 | # | Decision | Status |
 |---|---|---|
 | 1 | Game engine and tools | Open |
-| 2 | Combat model: turn-based or real-time | Open |
+| 2 | Combat model | **Decided: real-time combat (Section 11)** |
 | 3 | Size and structure of the first region | Open |
 | 4 | The six creature concepts and names | Open |
 | 5 | Enemy concepts | Open |
 | 6 | Story details and cause of the Great Withering | Open |
 | 7 | Art style and audio style | Open |
 | 8 | Whether creatures evolve or change form | Open |
-| 9 | Size of the active creature team | Open |
+| 9 | Number of creatures the player can carry, and how the companion is chosen | Open |
 | 10 | Target age rating | Open |
+| 11 | Combat controls: attack, dodge, and ability buttons | Open |
+| 12 | Distinct combat role and combat abilities for each creature | Open |
+| 13 | Companion behaviour and switching during combat | Open |
+| 14 | Combat balance values: health, damage, cooldowns, and timings | Open |
