@@ -1,6 +1,6 @@
 # Everwild — Game Design Document
 
-**Status:** Draft v0.4
+**Status:** Draft v0.5
 **Platform:** Android and iOS
 **Document owner:** Everwild team
 **Last updated:** December 15, 2026
@@ -10,7 +10,8 @@
 > Items marked **[ASSUMPTION]** are reasonable guesses that still need approval.
 > Items marked **[IDEA — NEEDS APPROVAL]** are proposals that the team has not agreed on yet.
 > Creature designs, names, and story details are **not final**. The team must approve them before art or writing starts.
-> See Section 19 for the version history.
+> All creature names, species, and abilities suggested so far are provisional concepts, not approved canon.
+> See Section 21 for the version history.
 
 ---
 
@@ -22,7 +23,9 @@ The continent is **one seamless open world**. The player moves between natural e
 The player discovers creatures, earns their trust, and builds a small team. Everwild uses the **Hybrid Bonding and Recruitment System** for creature collection. See Section 9.
 Creatures help the player explore, solve environmental puzzles, fight enemies, and restore damaged parts of the world.
 
-The full continent is the long-term goal. The first playable version covers one region of it. See Section 16.
+Creatures belong to **six elements**: **Ember, Tide, Bloom, Terra, Zephyr, and Aether**. The first release has 18 original creatures. See Section 11 and Section 12.
+
+The full continent is the long-term goal. The first playable version covers one region of it. See Section 18.
 
 A mysterious event called the **Great Withering** has disrupted the natural balance of the continent.
 The player becomes a **guardian** who helps the world recover.
@@ -63,7 +66,8 @@ The player becomes a **guardian** who helps the world recover.
 Everwild is a **3D creature-collecting fantasy RPG** with exploration and light puzzle solving.
 
 - **Creature collecting:** Discover, bond with, and recruit creatures. See Section 9.
-- **Real-time combat:** The player fights directly in the world with a companion creature. See Section 11.
+- **Real-time combat:** The player fights directly in the world with a companion creature. See Section 13.
+- **Elemental creatures:** Six elements with situational interactions in combat, exploration, and world restoration, not a rigid weakness chart. See Section 11.
 - **Exploration-adventure:** Movement, discovery, and environmental puzzles.
 - **RPG progression:** Levels, abilities, and upgrades for the guardian and creatures.
 
@@ -147,7 +151,7 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 - Buttons should be easy to reach with the thumbs.
 - The player can change button size and position in the settings. **[IDEA — NEEDS APPROVAL]**
 - Controls must be simple. Avoid too many buttons on screen at once.
-- Combat controls must work well on touchscreens. See Section 11.
+- Combat controls must work well on touchscreens. See Section 13.
 - A short guided tutorial teaches movement, camera, and the first creature.
 
 ---
@@ -173,11 +177,11 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 **Long loop (the first release)**
 
 1. Explore the whole first playable region of the continent.
-2. Collect the six creatures.
+2. Collect the 18 creatures in the first release.
 3. Finish the short questline.
 4. Restore the region and prepare the path to the next part of the continent.
 
-The first release does not include the whole continent. The rest of the continent is the long-term future of the game. See Section 16 and Section 17.
+The first release does not include the whole continent. The rest of the continent is the long-term future of the game. See Section 18 and Section 19.
 
 ---
 
@@ -192,7 +196,7 @@ Everwild takes place on **one enormous fantasy continent**. The continent is **o
 - The continent is one continuous explorable land.
 - The player can travel between different natural environments without separate region-selection screens.
 - Possible environments include forests, mountains, rivers, valleys, and other fantasy biomes. The final list of biomes is not approved yet. **[IDEA — NEEDS APPROVAL]**
-- The first playable version includes only **one region** of the continent. See Section 16. The full continent is the long-term goal, not a first-release promise.
+- The first playable version includes only **one region** of the continent. See Section 18. The full continent is the long-term goal, not a first-release promise.
 - The size of the full continent and the size of the first playable region are not set yet. **[IDEA — NEEDS APPROVAL]**
 
 **World design**
@@ -201,7 +205,8 @@ Everwild takes place on **one enormous fantasy continent**. The continent is **o
 - **Abilities shape discovery.** Creature abilities help the player interact with the world and find new places, paths, and creatures.
 - **Creatures are discovered, not only collected.** The player finds creatures in the open world, interacts with them, learns their preferences, and earns their trust. Bonding and Special Recruitment are tied to exploration. See Section 9.
 - **Open does not mean lost.** Use landmarks, paths, and light to guide the player. The first playable region must be easy to read.
-- **Visible recovery.** Restoring a place should change how it looks and how it plays. See Section 12.
+- **Elements in the world.** All six elements have useful applications in exploration, combat, and world restoration. Elemental creature abilities help the player interact with the world and find new places. See Section 11.
+- **Visible recovery.** Restoring a place should change how it looks and how it plays. See Section 14.
 
 **Exploration goals**
 
@@ -211,6 +216,7 @@ Everwild takes place on **one enormous fantasy continent**. The continent is **o
 - Reward players who return to old places with new creatures or abilities.
 - Use creature abilities to unlock new paths. This is "ability gating". A simple example is a creature that can clear a blocked path.
 - Encourage meaningful interaction with creatures, not only collection.
+- Let every element help the player explore and restore the world.
 
 **Exploration rules**
 
@@ -262,7 +268,7 @@ Everwild uses two complementary creature-acquisition approaches. This decision r
 
 **Collection goals**
 
-- Six original creatures in the first region.
+- 18 original creatures in the first region. See Section 12.
 - Every creature has a clear appearance, a personality, a role, and at least one useful ability.
 - The player should want to collect a creature because of who it is and what it can do, not only because of its look.
 - Bonding and recruitment should be clear, fair, and easy to understand.
@@ -280,7 +286,7 @@ The approved flow is: find a creature, interact with it, learn its preferences, 
 
 **Special Recruitment — open details [IDEA — NEEDS APPROVAL]**
 
-- Which of the six creatures use Special Recruitment, and which use Bonding and Friendship. Some creatures may use both. The split is not set yet.
+- Which of the 18 creatures use Special Recruitment, and which use Bonding and Friendship. Some creatures may use both. The split is not set yet.
 - The unique encounters, quests, challenges, and special conditions for each creature.
 - How the player learns what a creature needs.
 
@@ -295,23 +301,15 @@ These example ideas are for discussion only. They are **not final**:
 - Both approaches are used in the first release. Creatures are not all acquired in the same way.
 - Creatures live in places that make sense. For example, a creature linked to water lives near water.
 - Creature behaviors and personalities must be visible to the player during exploration. How they are shown is open. **[IDEA — NEEDS APPROVAL]**
-- One companion creature fights alongside the guardian in combat. See Section 11.
+- One companion creature fights alongside the guardian in combat. See Section 13.
 - The player can also keep other creatures. The total team size is not set yet. **[IDEA — NEEDS APPROVAL]**
 - Collected creatures are recorded in a creature journal. The journal shows basic facts, what the player has learned about the creature, and where it was found. **[ASSUMPTION]**
 - Some creatures need a specific ability to reach. This links collection to exploration.
+- Every creature has an element identity. Most creatures have one primary element. A small minority have two elements. See Section 11 and Section 12.
 
-**Six creatures — open design slots**
+**Creature roster**
 
-The six creatures are **not designed yet**. This table only lists the roles the first region needs. The team must approve names and concepts before design work starts. **[IDEA — NEEDS APPROVAL]**
-
-| Slot | Purpose in the game | Design status |
-|---|---|---|
-| Creature 1 | Starter creature. Easy to use. Works for basic movement and puzzles. | Open — needs concept |
-| Creature 2 | Exploration helper. Opens a new path or reaches a new height. | Open — needs concept |
-| Creature 3 | Puzzle helper. Interacts with the environment in a unique way. | Open — needs concept |
-| Creature 4 | Combat helper. Strong against a common enemy type. | Open — needs concept |
-| Creature 5 | Support helper. Helps the team or the player recover. | Open — needs concept |
-| Creature 6 | Rare creature. Harder to find. Tied to restoration. | Open — needs concept |
+The first-release roster is defined in Section 12: 18 original creatures, made of 15 single-element creatures and 3 dual-element creatures. Individual creature names, species, abilities, and designs are **not approved yet**. All previously suggested creature names, species, and abilities are provisional concepts, not canon.
 
 **Collection rules to avoid in the first release**
 
@@ -340,12 +338,118 @@ Every creature should have **meaningful abilities**. Each ability should help th
 - Abilities used in the world should have a short cooldown or a clear limit. **[ASSUMPTION]**
 - Restoring the world should use creature abilities, not only quest items. **[IDEA — NEEDS APPROVAL]**
 - The team must make sure the player cannot get stuck. There must always be another way to solve a problem. **[ASSUMPTION]**
-- In real-time combat, the player activates creature abilities during the fight. See Section 11.
-- Every creature must have a distinct combat role and combat abilities. The final combat roles are not designed yet. **[IDEA — NEEDS APPROVAL]**
+- In real-time combat, the player activates creature abilities during the fight. See Section 13.
+- Every creature must have a distinct combat role and combat abilities. The 18 combat roles are not designed yet. **[IDEA — NEEDS APPROVAL]**
+- Every element should have useful applications in combat, exploration, and world restoration. See Section 11.
+- Abilities should show the creature's element in how they look and work. How this is shown is open. **[IDEA — NEEDS APPROVAL]**
 
 ---
 
-## 11. Combat
+## 11. Elemental System
+
+**Six elements — DECIDED**
+
+The first release has six elements: **Ember, Tide, Bloom, Terra, Zephyr, and Aether**.
+
+**Elemental interactions — DECIDED: situational, not a rigid chart**
+
+- Combat uses **situational elemental interactions**, not a rigid elemental weakness chart.
+- Elemental effectiveness depends on three things:
+  - the individual abilities used,
+  - the enemy's behavior,
+  - and the environmental circumstances.
+- The player should think about the fight in front of them, not memorize a fixed table.
+- The exact rules for how abilities, enemy behavior, and environment combine are not set yet. **[IDEA — NEEDS APPROVAL]**
+- How the game shows an elemental interaction to the player is not set yet. **[IDEA — NEEDS APPROVAL]**
+
+**All elements in all three areas — DECIDED**
+
+All elements should have useful applications in combat, exploration, and world restoration.
+
+| Area | Requirement |
+|---|---|
+| Combat | Every element has useful combat abilities. Effectiveness is situational. |
+| Exploration | Every element helps the player interact with and discover the world. |
+| World restoration | Every element has a role in restoring parts of the world. |
+
+- The exact exploration and restoration applications for each element are not set yet. **[IDEA — NEEDS APPROVAL]**
+- Whether enemies also use the six elements is not decided. **[IDEA — NEEDS APPROVAL]**
+
+**Creature Element Identities — DECIDED**
+
+- Most creatures have one primary element.
+- Only a small minority have two elements. In the first release, 3 of the 18 creatures are dual-element. See Section 12.
+- Dual-element creatures have a primary element and a secondary element.
+- Dual-element creatures should provide distinctive interactions. They are **not** automatically more powerful than single-element creatures.
+- Single-element creatures must remain valuable and viable.
+
+**Open element details [IDEA — NEEDS APPROVAL]**
+
+- Which elements pair together in the 3 dual-element creatures.
+- How a primary element and a secondary element differ in gameplay.
+- How a creature's element is shown on the creature and in the journal.
+- The names, icons, and colors used to show each element in the game.
+
+---
+
+## 12. Creature Roster
+
+**First-release roster — DECIDED**
+
+| Item | Decision |
+|---|---|
+| Target roster | 18 original creatures |
+| Single-element creatures | 15 |
+| Dual-element creatures | 3 exceptional creatures |
+| Distribution | Three single-element creatures associated with each element |
+| Elements | Ember, Tide, Bloom, Terra, Zephyr, and Aether |
+
+**Roster table (design slots only)**
+
+All 18 creatures are **not designed yet**. This table lists the element slots from the approved decisions. It does not assign names, species, abilities, or rarity.
+
+| Element | Single-element slots | Dual-element slots |
+|---|---|---|
+| Ember | 3 | — |
+| Tide | 3 | — |
+| Bloom | 3 | — |
+| Terra | 3 | — |
+| Zephyr | 3 | — |
+| Aether | 3 | — |
+| Dual-element (any pair) | — | 3 exceptional creatures |
+
+**Number check — needs review [NEEDS APPROVAL]**
+
+The approved numbers do not fully match each other:
+
+- The approved target is 18 creatures: 15 single-element and 3 dual-element.
+- The approved distribution is three single-element creatures for each of the six elements. Six elements × three creatures = 18 single-element creatures. Together with 3 dual-element creatures, this gives 21 creatures.
+- 18 creatures with 15 single-element creatures gives an average of 2.5 single-element creatures per element, not 3.
+
+The team must confirm which numbers are correct before roster design starts. This document does not choose one.
+
+**Roster design rules — DECIDED**
+
+- Every creature has an element identity. Most creatures have one primary element. Only a small minority have two elements. See Section 11.
+- Dual-element creatures are exceptional. They provide distinctive interactions, not automatically greater power.
+- Single-element creatures must remain valuable and viable.
+- Creature names, species, individual abilities, rarity assignments, and recruitment conditions are not approved yet.
+- All creature names, species, and abilities suggested in earlier drafts or discussions are **provisional concepts**, not approved canon.
+
+**Open roster details [IDEA — NEEDS APPROVAL]**
+
+- Names, species, and visual concepts for all 18 creatures.
+- Resolution of the number check above.
+- Which elements the 3 dual-element creatures combine.
+- Individual abilities, combat roles, and exploration and restoration uses for each creature.
+- Rarity assignments for each creature.
+- Recruitment approach (Bonding and Friendship or Special Recruitment) and conditions for each creature.
+- The starter creature, if the first release has one.
+- Body types, personalities, and preferences for each creature. See Section 16 for anatomy direction.
+
+---
+
+## 13. Combat
 
 Combat is a basic part of the first release. It supports exploration and creature collection. It is not the main focus of the game.
 
@@ -353,7 +457,7 @@ Combat is a basic part of the first release. It supports exploration and creatur
 
 - Easy to learn in a few minutes.
 - Clear feedback: the player sees what happened and why.
-- Creature choice matters. Different creatures are good against different enemies.
+- Creature and element choice matter. Different creatures and elements suit different enemies and situations.
 - Short battles that fit mobile play sessions.
 
 **Combat model — DECIDED: real-time combat**
@@ -369,6 +473,13 @@ The team has selected **real-time combat**. This decision replaces the earlier t
 5. **Distinct roles.** Every creature should have a distinct combat role and abilities.
 6. **Touchscreen first.** Controls must be designed for touchscreens on Android and iOS, with mobile-friendly movement and accessible combat buttons.
 7. **Small-team friendly.** The combat system must be achievable for a small development team. Keep the rules small, clear, and easy to test.
+
+**Elemental interactions in combat — DECIDED**
+
+- Combat uses situational elemental interactions, not a rigid elemental weakness chart. See Section 11.
+- Elemental effectiveness depends on the individual abilities, the enemy's behavior, and the environmental circumstances.
+- A companion creature's element is one factor in a fight, together with movement, timing, dodging, positioning, and ability selection.
+- No creature should win a fight only because of its element.
 
 **Draft combat flow [IDEA — NEEDS APPROVAL]**
 
@@ -400,6 +511,7 @@ The following details are not approved yet. Do not treat them as final.
 - Whether the player can switch the companion creature during combat.
 - How much the guardian fights directly compared with the companion creature.
 - Enemy behaviours, attack patterns, and movement.
+- How elemental interactions are calculated and shown to the player.
 - Balance values: health, damage, cooldowns, speeds, and timing windows.
 - How losing a fight works. For example, the player returns to a safe point. **[ASSUMPTION]**
 - How the companion creature recovers after a fight. **[ASSUMPTION]**
@@ -408,7 +520,7 @@ The following details are not approved yet. Do not treat them as final.
 
 - Keep the rule set small. A small team must be able to build, test, and balance it.
 - Prefer a few clear, readable actions over many complex systems.
-- Every creature must have a distinct combat role. The six combat roles are not designed yet.
+- Every creature must have a distinct combat role. The 18 combat roles are not designed yet.
 - Enemies are creatures or forces damaged by the Great Withering. **[IDEA — NEEDS APPROVAL]**
 - The player can see enemy strength before a fight starts. **[IDEA — NEEDS APPROVAL]**
 - Combat must stay readable on a phone screen. The player must see the guardian, the companion, the enemy, and danger warnings clearly. **[ASSUMPTION]**
@@ -427,7 +539,7 @@ The first region needs a **small number of enemy types**. The target is three to
 
 ---
 
-## 12. Progression
+## 14. Progression
 
 Everwild has two kinds of progression: the **guardian** and the **creatures**.
 
@@ -467,7 +579,7 @@ Everwild has two kinds of progression: the **guardian** and the **creatures**.
 
 ---
 
-## 13. Story Premise
+## 15. Story Premise
 
 > **Draft story. This is not final canon.**
 
@@ -488,7 +600,7 @@ The player discovers creatures, earns their trust, and uses their abilities to r
 - What caused the Great Withering? The cause is **not decided**.
 - Who or what is a guardian? The role is **not fully defined**.
 - Is there a main villain, an organization, or no villain at all? **Not decided**.
-- How do the six creatures connect to the story? **Not decided**.
+- How do the creatures and the six elements connect to the story? **Not decided**.
 - How much story is told in the first release? **Not decided**.
 
 **Story rules for this stage**
@@ -499,31 +611,65 @@ The player discovers creatures, earns their trust, and uses their abilities to r
 
 ---
 
-## 14. Art Direction
+## 16. Art Direction
 
-**Visual goals**
+**Visual direction — DECIDED: Premium Stylized Fantasy 3D**
 
-- **Decided:** a stylized, polished 3D visual direction. Realistic graphics are not the goal.
+- Everwild uses **Premium Stylized Fantasy 3D**. Realistic graphics are not the goal.
 - Readable shapes and colors so players can find paths, creatures, and points of interest.
 - A clear visual difference between healthy places and places damaged by the Great Withering.
 - Restoring an area should be easy to see: more color, more life, more light. **[IDEA — NEEDS APPROVAL]**
-- Creatures should have simple, strong silhouettes that are easy to recognize on a phone screen.
+
+**Creature art direction — DECIDED: Premium Stylized Fantasy 3D**
+
+- Creatures should have expressive faces.
+- Creatures should have recognizable silhouettes.
+- Creatures should have detailed materials.
+- Creatures should have natural movement.
+- Creatures should have carefully designed elemental effects.
+- Avoid cheap plastic-toy appearances.
+- Avoid excessive visual effects.
+- Optimize visual effects and materials for Android and iOS.
+
+**Creature anatomy — DECIDED: Balanced proportions**
+
+- Creatures use balanced proportions.
+- Slightly exaggerated expressive features are allowed while keeping believable anatomy.
+- Each species should have anatomy appropriate to its body type, movement, and abilities.
+- Small, quadrupedal, heavy, flying, aquatic, and mystical creatures should each have distinct anatomical characteristics.
+- Animations must respect each creature's anatomy, weight, and movement style.
+- Avoid repetitive silhouettes and identical body proportions across the roster.
+
+**Animation — direction and open details**
+
+- **Decided:** creatures have natural movement. Animations must respect each creature's anatomy, weight, and movement style.
+- Each creature should move in a way that is easy to recognize during exploration and combat. **[IDEA — NEEDS APPROVAL]**
+
+Open animation details **[IDEA — NEEDS APPROVAL]**:
+
+- The number and length of animations for each creature.
+- The rigging and animation method.
+- Animation budgets for mobile performance.
+- How animations are shared between creatures for combat, exploration, and bonding.
+- How expressions and personalities are shown through animation.
 
 **Performance goals**
 
 - Graphics must fit mid-range phones.
-- Use a clean, simple style that ages well and is cheaper to produce than realistic art.
+- Visual effects and materials must be optimized for Android and iOS.
+- Use a clean, readable style that ages well and is cheaper to produce than realistic art.
 
 **Open art questions [NEEDS APPROVAL]**
 
 - Overall color palette and mood.
-- Creature art style.
 - Guardian character style.
 - How the Great Withering looks and feels.
+- Specific creature designs, material details, and elemental effect designs.
+- Exact rendering details for the Premium Stylized Fantasy 3D direction, for example how stylized textures and lighting are made. **[IDEA — NEEDS APPROVAL]**
 
 ---
 
-## 15. Audio Direction
+## 17. Audio Direction
 
 **Audio goals**
 
@@ -541,7 +687,7 @@ The player discovers creatures, earns their trust, and uses their abilities to r
 
 ---
 
-## 16. First-Release Scope
+## 18. First-Release Scope
 
 The first playable version is a small, complete slice of the game.
 It proves the core idea: explore, collect, use creature abilities, and restore the world.
@@ -551,10 +697,12 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 | Feature | Target |
 |---|---|
 | Playable area | One region of the continent. This is a slice of the seamless open world, not the full continent. |
-| Creatures | Six original creatures |
+| Creatures | 18 original creatures: 15 single-element and 3 dual-element (Section 12). The roster number check in Section 12 needs approval. **[IDEA — NEEDS APPROVAL]** |
+| Elements | Six elements: Ember, Tide, Bloom, Terra, Zephyr, and Aether (Section 11) |
+| Creature art, anatomy, and animation | Premium Stylized Fantasy 3D; balanced proportions; animations that respect anatomy, weight, and movement style (Section 16) |
 | Enemy types | A small number (target: three to four) |
 | Story | One short questline |
-| Combat | Basic real-time combat with the guardian and a companion creature (Section 11) |
+| Combat | Basic real-time combat with the guardian and a companion creature, using situational elemental interactions (Section 13) |
 | Collection | Hybrid Bonding and Recruitment System (Section 9), with a simple journal. Bonding details stay basic for the first release. **[IDEA — NEEDS APPROVAL]** |
 | Progression | Simple progression for the guardian and creatures |
 | Saving | Save and load progress |
@@ -575,56 +723,83 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 - Do not add features that are not needed to prove the core loop.
 - The first release must be finishable and stable before new features are added.
 - Every feature in the table above needs a clear owner and a test plan before production starts. **[IDEA — NEEDS APPROVAL]**
-- Combat in the first release uses the real-time model in Section 11. Turn-based combat is not in scope.
+- Combat in the first release uses the real-time model in Section 13. Turn-based combat is not in scope.
 - The first release uses the one seamless open world structure from Section 8. It does not include the whole continent. The rest of the continent is future work.
+- The first release includes all six elements and targets the 18-creature roster in Section 12. Final creature concepts must be approved before art production starts. **[IDEA — NEEDS APPROVAL]**
 
 ---
 
-## 17. Future Possibilities
+## 19. Future Possibilities
 
 These ideas are **not planned** for the first release. They are only possibilities for later. Each one needs approval and its own plan. **[IDEA — NEEDS APPROVAL]**
 
 - More of the enormous continent, beyond the first playable region. The long-term goal is one seamless open world across the whole continent.
-- More creatures beyond the first six.
-- Deeper exploration puzzles that use creature abilities.
+- More creatures beyond the first 18.
+- More elements beyond the six elements in the first release.
+- Deeper exploration puzzles that use creature abilities and elemental applications.
 - A larger story that answers the open questions about the Great Withering.
 - More ways to restore the world and make it change visually.
 - Optional online features. Multiplayer, trading, and breeding remain out of scope until the team decides otherwise for a later product.
 
 ---
 
-## 18. Open Decisions
+## 20. Open Decisions
 
-The team must decide these items before production design is final:
+This section separates **finalized design decisions** from **unresolved implementation details**. Only the items in the first table are decided. Every item in the second table is still open and must not be treated as final.
 
-| # | Decision | Status |
+**Finalized decisions**
+
+| Decision | Decision details | Section |
+|---|---|---|
+| Platforms | Android and iOS | 2 |
+| Camera and exploration | Third-person camera and free exploration | 6 |
+| Combat model | Real-time combat. The player directly controls the guardian, and a companion creature fights alongside. | 13 |
+| World structure | One seamless open world across one enormous fantasy continent | 8 |
+| First-release world scope | One region of the continent, not the full continent | 18 |
+| Visual direction | Premium Stylized Fantasy 3D | 16 |
+| Creature art direction | Expressive faces, recognizable silhouettes, detailed materials, natural movement, and carefully designed elemental effects. Avoid cheap plastic-toy appearances and excessive visual effects. Optimize effects and materials for Android and iOS. | 16 |
+| Creature anatomy | Balanced proportions. Slightly exaggerated expressive features with believable anatomy. Distinct anatomy for each body type. Animations respect anatomy, weight, and movement style. | 16 |
+| Creature acquisition | Hybrid Bonding and Recruitment System (Bonding and Friendship, and Special Recruitment) | 9 |
+| Elemental system | Six elements: Ember, Tide, Bloom, Terra, Zephyr, and Aether. Situational interactions, not a rigid weakness chart. Elemental effectiveness depends on individual abilities, enemy behavior, and environmental circumstances. All elements have uses in combat, exploration, and world restoration. | 11 |
+| Creature element identities | Most creatures have one primary element. A small minority have two elements, with a primary and a secondary element. Dual-element creatures give distinctive interactions, not automatically greater power. Single-element creatures stay valuable and viable. | 11 |
+| Roster targets | Target of 18 original creatures: 15 single-element and 3 dual-element. Three single-element creatures per element. The numbers need review (see Section 12). | 12 |
+
+**Unresolved implementation details [IDEA — NEEDS APPROVAL]**
+
+| # | Item | Status |
 |---|---|---|
 | 1 | Game engine and tools | Open |
-| 2 | Combat model | **Decided: real-time combat (Section 11)** |
-| 3 | World structure | **Decided: one seamless open world across one continent (Section 8)** |
-| 4 | The six creature concepts and names | Open |
-| 5 | Enemy concepts | Open |
-| 6 | Story details and cause of the Great Withering | Open |
-| 7 | Visual direction | **Decided: stylized, polished 3D (Section 14)** |
-| 8 | Whether creatures evolve or change form | Open |
-| 9 | Number of creatures the player can carry, and how the companion is chosen | Open |
-| 10 | Target age rating | Open |
-| 11 | Combat controls: attack, dodge, and ability buttons | Open |
-| 12 | Distinct combat role and combat abilities for each creature | Open |
-| 13 | Companion behaviour and switching during combat | Open |
-| 14 | Combat balance values: health, damage, cooldowns, and timings | Open |
-| 15 | Size of the first playable region, and size of the full continent | Open |
-| 16 | Environments (biomes) for the first playable region | Open |
-| 17 | Technical approach for seamless travel (background loading, world streaming, level of detail, mobile optimization) | Open — under investigation |
-| 18 | Creature acquisition system | **Decided: Hybrid Bonding and Recruitment System (Section 9)** |
-| 19 | Detailed art style, color palette, and audio style | Open |
-| 20 | Bonding method, bonding levels, and how trust is shown | Open |
-| 21 | Recruitment requirements for each creature, and which approach each creature uses | Open |
-| 22 | Creatures' personalities, behaviors, and preferences | Open |
+| 2 | Size of the first playable region and the full continent | Open |
+| 3 | Environments (biomes) for the first playable region | Open |
+| 4 | Technical approach for seamless travel (background loading, world streaming, level of detail, mobile optimization) | Open — under investigation |
+| 5 | Roster number check: 15 single-element creatures compared with three single-element creatures per element | Open |
+| 6 | Names, species, visual concepts, and personalities for the 18 creatures | Open |
+| 7 | Which elements the 3 dual-element creatures combine | Open |
+| 8 | Individual abilities, combat roles, and exploration and restoration uses for each creature | Open |
+| 9 | Exact rules for situational elemental interactions, and how the game shows them to the player | Open |
+| 10 | Element icons, colors, and how elements appear on creatures and in the journal | Open |
+| 11 | Whether enemies also use the six elements | Open |
+| 12 | Rarity assignments for each creature | Open |
+| 13 | Recruitment approach and conditions for each creature | Open |
+| 14 | Starter creature, if the first release has one | Open |
+| 15 | Bonding method, bonding levels, and how trust is shown | Open |
+| 16 | Number of creatures the player can carry, and how the companion is chosen | Open |
+| 17 | Whether creatures evolve or change form | Open |
+| 18 | Guardian and creature progression numbers and rewards | Open |
+| 19 | Enemy concepts | Open |
+| 20 | Combat controls: attack, dodge, and ability buttons | Open |
+| 21 | Companion behaviour and switching during combat | Open |
+| 22 | Combat balance values: health, damage, cooldowns, and timings | Open |
+| 23 | Detailed art style beyond Premium Stylized Fantasy 3D, color palette, and audio style | Open |
+| 24 | Guardian character style, and how the Great Withering looks and feels | Open |
+| 25 | Specific creature designs, material details, and elemental effect designs | Open |
+| 26 | Animation details: number of animations per creature, rigging method, and animation budgets for mobile | Open |
+| 27 | Story details and the cause of the Great Withering | Open |
+| 28 | Target age rating | Open |
 
 ---
 
-## 19. Version History
+## 21. Version History
 
 | Version | Date | Summary |
 |---|---|---|
@@ -632,3 +807,4 @@ The team must decide these items before production design is final:
 | v0.2 | December 15, 2026 | Finalized real-time combat with a directly controlled guardian and a companion creature. |
 | v0.3 | December 15, 2026 | Finalized one seamless open world across one enormous fantasy continent. |
 | v0.4 | December 15, 2026 | Finalized the Hybrid Bonding and Recruitment System for creature collection. Marked the stylized, polished 3D visual direction as decided. Added this version history. |
+| v0.5 | December 15, 2026 | Finalized the six-element system with situational interactions, creature element identities, the 18-creature roster targets, Premium Stylized Fantasy 3D creature art direction, balanced-proportion anatomy, and animation rules. Flagged a roster number check for approval. Split the decisions section into finalized decisions and unresolved implementation details. |
