@@ -1,6 +1,6 @@
 # Everwild — Game Design Document
 
-**Status:** Draft v0.3
+**Status:** Draft v0.4
 **Platform:** Android and iOS
 **Document owner:** Everwild team
 **Last updated:** December 15, 2026
@@ -10,6 +10,7 @@
 > Items marked **[ASSUMPTION]** are reasonable guesses that still need approval.
 > Items marked **[IDEA — NEEDS APPROVAL]** are proposals that the team has not agreed on yet.
 > Creature designs, names, and story details are **not final**. The team must approve them before art or writing starts.
+> See Section 19 for the version history.
 
 ---
 
@@ -18,7 +19,7 @@
 Everwild is an original 3D creature-collecting fantasy RPG for Android and iOS.
 The player explores one enormous fantasy continent from a third-person camera.
 The continent is **one seamless open world**. The player moves between natural environments in one continuous land, without region-selection screens.
-The player discovers creatures, collects them, and builds a small team.
+The player discovers creatures, earns their trust, and builds a small team. Everwild uses the **Hybrid Bonding and Recruitment System** for creature collection. See Section 9.
 Creatures help the player explore, solve environmental puzzles, fight enemies, and restore damaged parts of the world.
 
 The full continent is the long-term goal. The first playable version covers one region of it. See Section 16.
@@ -29,7 +30,7 @@ The player becomes a **guardian** who helps the world recover.
 **Core pillars**
 
 1. **Explore:** One seamless open continent that rewards curiosity.
-2. **Collect:** Creatures that are worth finding, not just catching.
+2. **Collect:** Creatures that are worth finding. Earn their trust through bonding and special recruitment.
 3. **Cooperate:** Creatures help with movement and puzzles, not only with battle.
 4. **Restore:** Progress is visible in the world. Fixing a place makes it look and feel better.
 5. **Grow:** Simple, clear progression for both the guardian and the creatures.
@@ -61,7 +62,7 @@ The player becomes a **guardian** who helps the world recover.
 
 Everwild is a **3D creature-collecting fantasy RPG** with exploration and light puzzle solving.
 
-- **Creature collecting:** Find, catch, and raise creatures.
+- **Creature collecting:** Discover, bond with, and recruit creatures. See Section 9.
 - **Real-time combat:** The player fights directly in the world with a companion creature. See Section 11.
 - **Exploration-adventure:** Movement, discovery, and environmental puzzles.
 - **RPG progression:** Levels, abilities, and upgrades for the guardian and creatures.
@@ -157,14 +158,14 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 
 1. Explore the area.
 2. Find a creature, a puzzle, or an obstacle.
-3. Use a creature ability to solve the problem or catch the creature.
-4. Earn a reward: a new creature, a resource, or experience.
+3. Use a creature ability to solve the problem, or interact with the creature.
+4. Earn a reward: a new companion, a resource, or experience.
 5. Move on.
 
 **Medium loop (20–40 minutes)**
 
 1. Follow a quest or explore a new part of the first playable region.
-2. Meet a new creature type.
+2. Meet a new creature and learn about its personality and preferences.
 3. Improve the team and the guardian.
 4. Restore a part of the region.
 5. See the world change for the better.
@@ -198,6 +199,7 @@ Everwild takes place on **one enormous fantasy continent**. The continent is **o
 
 - **Integrated exploration.** Creatures, quests, discoveries, environmental puzzles, and combat all happen in the world. The player finds them while moving through the open world. They are not only in separate menus or separate levels.
 - **Abilities shape discovery.** Creature abilities help the player interact with the world and find new places, paths, and creatures.
+- **Creatures are discovered, not only collected.** The player finds creatures in the open world, interacts with them, learns their preferences, and earns their trust. Bonding and Special Recruitment are tied to exploration. See Section 9.
 - **Open does not mean lost.** Use landmarks, paths, and light to guide the player. The first playable region must be easy to read.
 - **Visible recovery.** Restoring a place should change how it looks and how it plays. See Section 12.
 
@@ -208,6 +210,7 @@ Everwild takes place on **one enormous fantasy continent**. The continent is **o
 - Make travel between environments feel like one journey, not a set of separate levels.
 - Reward players who return to old places with new creatures or abilities.
 - Use creature abilities to unlock new paths. This is "ability gating". A simple example is a creature that can clear a blocked path.
+- Encourage meaningful interaction with creatures, not only collection.
 
 **Exploration rules**
 
@@ -243,20 +246,58 @@ The team must test the chosen approach on real Android and iOS devices before it
 The player finds and collects creatures across the continent.
 Each creature should be memorable, useful, and linked to a place in the world.
 
+**Acquisition system — DECIDED: Hybrid Bonding and Recruitment System**
+
+Everwild uses two complementary creature-acquisition approaches. This decision replaces the earlier catching proposal (weaken a creature, then use a catching tool). A catching tool is no longer part of the design.
+
+1. **Bonding and Friendship:** Players discover creatures during exploration, interact with them, learn their preferences, help them, and gradually earn their trust until they willingly become companions.
+2. **Special Recruitment:** Certain creatures require unique encounters, quests, challenges, or special conditions before they agree to join the player.
+
+**Design principles (approved)**
+
+- Creatures should feel like living beings with individual behaviors and personalities.
+- Different creatures may have different recruitment requirements.
+- Collection should encourage exploration, meaningful interaction, and discovery.
+- Avoid repetitive, identical recruitment tasks for every creature.
+
 **Collection goals**
 
 - Six original creatures in the first region.
-- Every creature has a clear appearance, a role, and at least one useful ability.
-- The player should want to collect a creature because of what it can do, not only because of its look.
-- Catching should be simple and fair.
+- Every creature has a clear appearance, a personality, a role, and at least one useful ability.
+- The player should want to collect a creature because of who it is and what it can do, not only because of its look.
+- Bonding and recruitment should be clear, fair, and easy to understand.
 
-**Collection rules (proposals)**
+**Bonding and Friendship — open details [IDEA — NEEDS APPROVAL]**
 
-- The player weakens or calms a wild creature, then uses a catching tool or action. **[IDEA — NEEDS APPROVAL]**
+The approved flow is: find a creature, interact with it, learn its preferences, help it, and earn its trust. The following details are not approved yet.
+
+- How the player learns a creature's preferences.
+- What kinds of interaction and help are possible.
+- How the game tracks bonding progress. It could use steps, levels, or another method. No bonding levels are set yet.
+- How long bonding takes for each creature.
+- How the player sees trust or progress while bonding.
+- Whether a creature can refuse or leave during bonding.
+
+**Special Recruitment — open details [IDEA — NEEDS APPROVAL]**
+
+- Which of the six creatures use Special Recruitment, and which use Bonding and Friendship. Some creatures may use both. The split is not set yet.
+- The unique encounters, quests, challenges, and special conditions for each creature.
+- How the player learns what a creature needs.
+
+These example ideas are for discussion only. They are **not final**:
+
+- A creature that needs help with a specific environmental puzzle. **[IDEA — NEEDS APPROVAL]**
+- A creature tied to restoring a place in the world. **[IDEA — NEEDS APPROVAL]**
+- A creature connected to the short questline. **[IDEA — NEEDS APPROVAL]**
+
+**Collection rules**
+
+- Both approaches are used in the first release. Creatures are not all acquired in the same way.
 - Creatures live in places that make sense. For example, a creature linked to water lives near water.
+- Creature behaviors and personalities must be visible to the player during exploration. How they are shown is open. **[IDEA — NEEDS APPROVAL]**
 - One companion creature fights alongside the guardian in combat. See Section 11.
-- The player can also keep other collected creatures. The total team size is not set yet. **[IDEA — NEEDS APPROVAL]**
-- Collected creatures are recorded in a creature journal. The journal shows basic facts and where the creature was found. **[ASSUMPTION]**
+- The player can also keep other creatures. The total team size is not set yet. **[IDEA — NEEDS APPROVAL]**
+- Collected creatures are recorded in a creature journal. The journal shows basic facts, what the player has learned about the creature, and where it was found. **[ASSUMPTION]**
 - Some creatures need a specific ability to reach. This links collection to exploration.
 
 **Six creatures — open design slots**
@@ -392,7 +433,7 @@ Everwild has two kinds of progression: the **guardian** and the **creatures**.
 
 **Guardian progression**
 
-- The guardian earns experience from exploration, collection, quests, and battles.
+- The guardian earns experience from exploration, collection, bonding, special recruitment, quests, and battles.
 - Higher guardian levels unlock new features or improve the guardian. Details are open. **[IDEA — NEEDS APPROVAL]**
 - The guardian gains new tools that help with exploration. Examples: better movement or new ways to use creature abilities. **[IDEA — NEEDS APPROVAL]**
 
@@ -400,6 +441,8 @@ Everwild has two kinds of progression: the **guardian** and the **creatures**.
 
 - Creatures earn experience in battle and from use.
 - Creatures learn or improve abilities as they grow. Details are open. **[IDEA — NEEDS APPROVAL]**
+- Bonding and trust are part of creature progression. Bonding levels, stages, and numbers are not set yet. **[IDEA — NEEDS APPROVAL]**
+- Does a higher bond unlock new abilities, new interactions, or other rewards? Not decided. **[IDEA — NEEDS APPROVAL]**
 - Do creatures evolve or change form? Not decided. **[IDEA — NEEDS APPROVAL]**
 
 **World progression**
@@ -419,7 +462,7 @@ Everwild has two kinds of progression: the **guardian** and the **creatures**.
 
 - The game saves progress automatically. **[ASSUMPTION]**
 - The player can have at least one save slot. More slots are optional. **[IDEA — NEEDS APPROVAL]**
-- The save file stores: guardian progress, collected creatures, quest progress, restored areas, and position. **[ASSUMPTION]**
+- The save file stores: guardian progress, collected creatures, bonding progress for each creature, quest progress, restored areas, and position. **[ASSUMPTION]**
 - Saving must work offline and must not lose data if the app closes. This is a hard requirement.
 
 ---
@@ -460,7 +503,7 @@ The player discovers creatures, earns their trust, and uses their abilities to r
 
 **Visual goals**
 
-- A stylized 3D fantasy world. Realistic graphics are not the goal. **[IDEA — NEEDS APPROVAL]**
+- **Decided:** a stylized, polished 3D visual direction. Realistic graphics are not the goal.
 - Readable shapes and colors so players can find paths, creatures, and points of interest.
 - A clear visual difference between healthy places and places damaged by the Great Withering.
 - Restoring an area should be easy to see: more color, more life, more light. **[IDEA — NEEDS APPROVAL]**
@@ -488,7 +531,7 @@ The player discovers creatures, earns their trust, and uses their abilities to r
 - Each area should have its own mood.
 - Damaged areas should sound quiet or thin. Restored areas should sound full and alive. **[IDEA — NEEDS APPROVAL]**
 - Creatures need clear, friendly sounds that help the player recognize them.
-- Important actions need clear sound feedback, for example: catching a creature, using an ability, winning a battle.
+- Important actions need clear sound feedback, for example: bonding with or recruiting a creature, using an ability, winning a battle.
 
 **Open audio questions [NEEDS APPROVAL]**
 
@@ -512,7 +555,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 | Enemy types | A small number (target: three to four) |
 | Story | One short questline |
 | Combat | Basic real-time combat with the guardian and a companion creature (Section 11) |
-| Collection | Basic creature collection and a simple journal |
+| Collection | Hybrid Bonding and Recruitment System (Section 9), with a simple journal. Bonding details stay basic for the first release. **[IDEA — NEEDS APPROVAL]** |
 | Progression | Simple progression for the guardian and creatures |
 | Saving | Save and load progress |
 | Platforms | Android and iOS |
@@ -562,7 +605,7 @@ The team must decide these items before production design is final:
 | 4 | The six creature concepts and names | Open |
 | 5 | Enemy concepts | Open |
 | 6 | Story details and cause of the Great Withering | Open |
-| 7 | Art style and audio style | Open |
+| 7 | Visual direction | **Decided: stylized, polished 3D (Section 14)** |
 | 8 | Whether creatures evolve or change form | Open |
 | 9 | Number of creatures the player can carry, and how the companion is chosen | Open |
 | 10 | Target age rating | Open |
@@ -573,3 +616,19 @@ The team must decide these items before production design is final:
 | 15 | Size of the first playable region, and size of the full continent | Open |
 | 16 | Environments (biomes) for the first playable region | Open |
 | 17 | Technical approach for seamless travel (background loading, world streaming, level of detail, mobile optimization) | Open — under investigation |
+| 18 | Creature acquisition system | **Decided: Hybrid Bonding and Recruitment System (Section 9)** |
+| 19 | Detailed art style, color palette, and audio style | Open |
+| 20 | Bonding method, bonding levels, and how trust is shown | Open |
+| 21 | Recruitment requirements for each creature, and which approach each creature uses | Open |
+| 22 | Creatures' personalities, behaviors, and preferences | Open |
+
+---
+
+## 19. Version History
+
+| Version | Date | Summary |
+|---|---|---|
+| v0.1 | December 15, 2026 | Initial draft GDD. |
+| v0.2 | December 15, 2026 | Finalized real-time combat with a directly controlled guardian and a companion creature. |
+| v0.3 | December 15, 2026 | Finalized one seamless open world across one enormous fantasy continent. |
+| v0.4 | December 15, 2026 | Finalized the Hybrid Bonding and Recruitment System for creature collection. Marked the stylized, polished 3D visual direction as decided. Added this version history. |
