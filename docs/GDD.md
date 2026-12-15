@@ -1,6 +1,6 @@
 # Everwild — Game Design Document
 
-**Status:** Draft v0.2
+**Status:** Draft v0.3
 **Platform:** Android and iOS
 **Document owner:** Everwild team
 **Last updated:** December 15, 2026
@@ -16,16 +16,19 @@
 ## 1. Game Overview
 
 Everwild is an original 3D creature-collecting fantasy RPG for Android and iOS.
-The player explores one large fantasy continent from a third-person camera.
+The player explores one enormous fantasy continent from a third-person camera.
+The continent is **one seamless open world**. The player moves between natural environments in one continuous land, without region-selection screens.
 The player discovers creatures, collects them, and builds a small team.
 Creatures help the player explore, solve environmental puzzles, fight enemies, and restore damaged parts of the world.
+
+The full continent is the long-term goal. The first playable version covers one region of it. See Section 16.
 
 A mysterious event called the **Great Withering** has disrupted the natural balance of the continent.
 The player becomes a **guardian** who helps the world recover.
 
 **Core pillars**
 
-1. **Explore:** A large, readable continent that rewards curiosity.
+1. **Explore:** One seamless open continent that rewards curiosity.
 2. **Collect:** Creatures that are worth finding, not just catching.
 3. **Cooperate:** Creatures help with movement and puzzles, not only with battle.
 4. **Restore:** Progress is visible in the world. Fixing a place makes it look and feel better.
@@ -48,6 +51,7 @@ The player becomes a **guardian** who helps the world recover.
 
 - The game must run well on mid-range phones, not only on high-end devices. **[ASSUMPTION]**
 - Loading times should be short.
+- Travel between natural environments should feel seamless, without separate region-selection screens. It must stay realistic for Android and iOS performance. See Section 8.
 - The game should work offline after download.
 - The first release has no online account requirement.
 
@@ -159,7 +163,7 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 
 **Medium loop (20–40 minutes)**
 
-1. Follow a quest or explore a new part of the region.
+1. Follow a quest or explore a new part of the first playable region.
 2. Meet a new creature type.
 3. Improve the team and the guardian.
 4. Restore a part of the region.
@@ -167,10 +171,12 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 
 **Long loop (the first release)**
 
-1. Explore the whole first region.
+1. Explore the whole first playable region of the continent.
 2. Collect the six creatures.
 3. Finish the short questline.
 4. Restore the region and prepare the path to the next part of the continent.
+
+The first release does not include the whole continent. The rest of the continent is the long-term future of the game. See Section 16 and Section 17.
 
 ---
 
@@ -178,25 +184,57 @@ These are the starting proposals. They need testing and approval. **[IDEA — NE
 
 Exploration is the main activity of Everwild.
 
+**World structure — DECIDED: one seamless open world**
+
+Everwild takes place on **one enormous fantasy continent**. The continent is **one seamless open world**. This decision replaces the earlier proposal of several connected zones.
+
+- The continent is one continuous explorable land.
+- The player can travel between different natural environments without separate region-selection screens.
+- Possible environments include forests, mountains, rivers, valleys, and other fantasy biomes. The final list of biomes is not approved yet. **[IDEA — NEEDS APPROVAL]**
+- The first playable version includes only **one region** of the continent. See Section 16. The full continent is the long-term goal, not a first-release promise.
+- The size of the full continent and the size of the first playable region are not set yet. **[IDEA — NEEDS APPROVAL]**
+
+**World design**
+
+- **Integrated exploration.** Creatures, quests, discoveries, environmental puzzles, and combat all happen in the world. The player finds them while moving through the open world. They are not only in separate menus or separate levels.
+- **Abilities shape discovery.** Creature abilities help the player interact with the world and find new places, paths, and creatures.
+- **Open does not mean lost.** Use landmarks, paths, and light to guide the player. The first playable region must be easy to read.
+- **Visible recovery.** Restoring a place should change how it looks and how it plays. See Section 12.
+
 **Exploration goals**
 
 - Make the player want to look around the next corner.
 - Give the player clear landmarks so they do not get lost.
+- Make travel between environments feel like one journey, not a set of separate levels.
 - Reward players who return to old places with new creatures or abilities.
 - Use creature abilities to unlock new paths. This is "ability gating". A simple example is a creature that can clear a blocked path.
 
 **Exploration rules**
 
-- The first region must be easy to read. Use landmarks, paths, and light to guide the player.
+- The first playable region must be easy to read. Use landmarks, paths, and light to guide the player.
+- The player travels between environments in one continuous world. Do not add region-selection screens.
 - Players can return to earlier areas. No area is locked forever. **[IDEA — NEEDS APPROVAL]**
-- Fast travel points keep travel short. **[IDEA — NEEDS APPROVAL]**
+- Fast travel points may keep travel short in the large open world. **[IDEA — NEEDS APPROVAL]**
 - The map shows discovered areas and points of interest. **[ASSUMPTION]**
 - Collection side activities (for example, finding hidden items) are optional. **[IDEA — NEEDS APPROVAL]**
 
+**Technical considerations — under investigation, not final [IDEA — NEEDS APPROVAL]**
+
+Seamless travel on Android and iOS is a technical challenge. The team will investigate these approaches. None of them is a final implementation yet.
+
+- **Background loading:** load parts of the world while the player moves, so travel does not stop for loading screens.
+- **World streaming:** load and unload pieces of the world around the player as needed.
+- **Level-of-detail systems:** show simpler versions of objects that are far from the camera. This saves performance on phones.
+- **Mobile optimization:** keep memory use, file size, battery use, and frame rate within the limits of mid-range phones.
+
+The team must test the chosen approach on real Android and iOS devices before it is approved. The aim is seamless travel that stays realistic for mobile performance. If an approach is too heavy for phones, the design must change. **[ASSUMPTION]**
+
 **Open questions**
 
-- How large is the first region? The target must be set by the team. **[IDEA — NEEDS APPROVAL]**
-- Should the continent be one open map or several connected zones? **[IDEA — NEEDS APPROVAL]**
+- How large is the full continent? The target must be set by the team. **[IDEA — NEEDS APPROVAL]**
+- How large is the first playable region? The target must be set by the team. **[IDEA — NEEDS APPROVAL]**
+- Which environments (biomes) appear in the first playable region? **[IDEA — NEEDS APPROVAL]**
+- Which technical approach will the team use for seamless travel? **[IDEA — NEEDS APPROVAL]**
 
 ---
 
@@ -367,7 +405,9 @@ Everwild has two kinds of progression: the **guardian** and the **creatures**.
 **World progression**
 
 - Restoring parts of the world is a visible sign of progress.
+- World progression happens inside the open world. The player sees the changes when they return to a restored area.
 - Each restored area can open new paths, creatures, or quests. **[IDEA — NEEDS APPROVAL]**
+- Discovering new environments, creatures, and places counts as progress. How the game shows this is open. **[IDEA — NEEDS APPROVAL]**
 
 **Progression rules**
 
@@ -467,7 +507,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 
 | Feature | Target |
 |---|---|
-| Playable region | One explorable region |
+| Playable area | One region of the continent. This is a slice of the seamless open world, not the full continent. |
 | Creatures | Six original creatures |
 | Enemy types | A small number (target: three to four) |
 | Story | One short questline |
@@ -493,6 +533,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 - The first release must be finishable and stable before new features are added.
 - Every feature in the table above needs a clear owner and a test plan before production starts. **[IDEA — NEEDS APPROVAL]**
 - Combat in the first release uses the real-time model in Section 11. Turn-based combat is not in scope.
+- The first release uses the one seamless open world structure from Section 8. It does not include the whole continent. The rest of the continent is future work.
 
 ---
 
@@ -500,7 +541,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 
 These ideas are **not planned** for the first release. They are only possibilities for later. Each one needs approval and its own plan. **[IDEA — NEEDS APPROVAL]**
 
-- More regions on the large continent.
+- More of the enormous continent, beyond the first playable region. The long-term goal is one seamless open world across the whole continent.
 - More creatures beyond the first six.
 - Deeper exploration puzzles that use creature abilities.
 - A larger story that answers the open questions about the Great Withering.
@@ -517,7 +558,7 @@ The team must decide these items before production design is final:
 |---|---|---|
 | 1 | Game engine and tools | Open |
 | 2 | Combat model | **Decided: real-time combat (Section 11)** |
-| 3 | Size and structure of the first region | Open |
+| 3 | World structure | **Decided: one seamless open world across one continent (Section 8)** |
 | 4 | The six creature concepts and names | Open |
 | 5 | Enemy concepts | Open |
 | 6 | Story details and cause of the Great Withering | Open |
@@ -529,3 +570,6 @@ The team must decide these items before production design is final:
 | 12 | Distinct combat role and combat abilities for each creature | Open |
 | 13 | Companion behaviour and switching during combat | Open |
 | 14 | Combat balance values: health, damage, cooldowns, and timings | Open |
+| 15 | Size of the first playable region, and size of the full continent | Open |
+| 16 | Environments (biomes) for the first playable region | Open |
+| 17 | Technical approach for seamless travel (background loading, world streaming, level of detail, mobile optimization) | Open — under investigation |
