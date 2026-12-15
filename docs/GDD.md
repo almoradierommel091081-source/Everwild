@@ -1,0 +1,483 @@
+# Everwild — Game Design Document
+
+**Status:** Draft v0.1
+**Platform:** Android and iOS
+**Document owner:** Everwild team
+**Last updated:** December 15, 2026
+
+> **How to read this document**
+> This is an early design draft. It describes the direction of the game, not final rules.
+> Items marked **[ASSUMPTION]** are reasonable guesses that still need approval.
+> Items marked **[IDEA — NEEDS APPROVAL]** are proposals that the team has not agreed on yet.
+> Creature designs, names, and story details are **not final**. The team must approve them before art or writing starts.
+
+---
+
+## 1. Game Overview
+
+Everwild is an original 3D creature-collecting fantasy RPG for Android and iOS.
+The player explores one large fantasy continent from a third-person camera.
+The player discovers creatures, collects them, and builds a small team.
+Creatures help the player explore, solve environmental puzzles, fight enemies, and restore damaged parts of the world.
+
+A mysterious event called the **Great Withering** has disrupted the natural balance of the continent.
+The player becomes a **guardian** who helps the world recover.
+
+**Core pillars**
+
+1. **Explore:** A large, readable continent that rewards curiosity.
+2. **Collect:** Creatures that are worth finding, not just catching.
+3. **Cooperate:** Creatures help with movement and puzzles, not only with battle.
+4. **Restore:** Progress is visible in the world. Fixing a place makes it look and feel better.
+5. **Grow:** Simple, clear progression for both the guardian and the creatures.
+
+---
+
+## 2. Target Platforms
+
+| Item | Plan |
+|---|---|
+| Primary platforms | Android and iOS |
+| Device types | Phones first. Tablets supported. **[ASSUMPTION]** |
+| Controls | Touch screen. Gamepad support is optional and not planned for the first release. **[IDEA — NEEDS APPROVAL]** |
+| Orientation | Landscape. **[ASSUMPTION]** |
+| Network | No internet connection needed to play. **[ASSUMPTION]** |
+| Technology | Game engine and tools are not chosen yet. **[IDEA — NEEDS APPROVAL]** |
+
+**Platform goals**
+
+- The game must run well on mid-range phones, not only on high-end devices. **[ASSUMPTION]**
+- Loading times should be short.
+- The game should work offline after download.
+- The first release has no online account requirement.
+
+---
+
+## 3. Genre
+
+Everwild is a **3D creature-collecting fantasy RPG** with exploration and light puzzle solving.
+
+- **Creature collecting:** Find, catch, and raise creatures.
+- **Turn-based or real-time combat:** The combat model is not chosen yet. See Section 11. **[IDEA — NEEDS APPROVAL]**
+- **Exploration-adventure:** Movement, discovery, and environmental puzzles.
+- **RPG progression:** Levels, abilities, and upgrades for the guardian and creatures.
+
+---
+
+## 4. Core Vision
+
+> **Help a wounded world come back to life with the creatures you find.**
+
+Everwild should feel calm, curious, and hopeful.
+The world is not a war zone. It is a place that lost its balance, and the player is part of its recovery.
+
+**Design goals**
+
+- **Curiosity over pressure.** Players explore because they want to see what is over the next hill.
+- **Creatures are partners.** Every creature should have a reason to exist beyond battle.
+- **Visible progress.** Restoring a place should change how it looks and how it plays.
+- **Simple to learn, clear to master.** A new player should understand the controls in the first few minutes.
+- **Friendly mobile sessions.** A player should be able to make useful progress in a short session. **[ASSUMPTION]**
+
+**Design rules**
+
+- No timers or energy systems that stop play. **[IDEA — NEEDS APPROVAL]**
+- No paid items that give a competitive advantage.
+- The first release is a complete single-player game, not a live service.
+
+---
+
+## 5. Target Audience
+
+**Primary audience**
+
+- Players aged 10 and above who like creature-collecting games, cozy exploration, and fantasy worlds.
+- Players who want a shorter, mobile-friendly RPG.
+
+**Secondary audience**
+
+- RPG fans who enjoy collecting, team building, and world restoration.
+- Parents and guardians who look for non-violent fantasy games. **[ASSUMPTION]**
+
+**Age rating goal**
+
+- PEGI 7 / ESRB E10+ or lower. **[IDEA — NEEDS APPROVAL]** Final rating depends on the content review.
+
+**Player needs we must meet**
+
+- Clear goals at all times.
+- Short, readable text.
+- Good touch controls.
+- A story that is easy to follow.
+
+---
+
+## 6. Camera and Controls
+
+### 6.1 Camera
+
+- **Third-person camera** behind and slightly above the player character.
+- The player can rotate the camera with a drag on the right side of the screen. **[ASSUMPTION]**
+- The camera follows the player smoothly.
+- The camera must not pass through walls or terrain. It moves closer when blocked. **[ASSUMPTION]**
+- The camera can be re-centered with a button. **[ASSUMPTION]**
+
+### 6.2 Controls (Touch Screen)
+
+These are the starting proposals. They need testing and approval. **[IDEA — NEEDS APPROVAL]**
+
+| Action | Control |
+|---|---|
+| Move | Left virtual stick |
+| Look / rotate camera | Drag on the right side of the screen |
+| Interact / talk | Button near the player or item of interest |
+| Call or switch creature | Creature button |
+| Use creature ability | Ability button |
+| Attack (if combat is real-time) | Attack button |
+| Open menu | Menu button |
+
+**Control rules**
+
+- Buttons should be easy to reach with the thumbs.
+- The player can change button size and position in the settings. **[IDEA — NEEDS APPROVAL]**
+- Controls must be simple. Avoid too many buttons on screen at once.
+- A short guided tutorial teaches movement, camera, and the first creature.
+
+---
+
+## 7. Core Gameplay Loop
+
+**Short loop (1–3 minutes)**
+
+1. Explore the area.
+2. Find a creature, a puzzle, or an obstacle.
+3. Use a creature ability to solve the problem or catch the creature.
+4. Earn a reward: a new creature, a resource, or experience.
+5. Move on.
+
+**Medium loop (20–40 minutes)**
+
+1. Follow a quest or explore a new part of the region.
+2. Meet a new creature type.
+3. Improve the team and the guardian.
+4. Restore a part of the region.
+5. See the world change for the better.
+
+**Long loop (the first release)**
+
+1. Explore the whole first region.
+2. Collect the six creatures.
+3. Finish the short questline.
+4. Restore the region and prepare the path to the next part of the continent.
+
+---
+
+## 8. Exploration
+
+Exploration is the main activity of Everwild.
+
+**Exploration goals**
+
+- Make the player want to look around the next corner.
+- Give the player clear landmarks so they do not get lost.
+- Reward players who return to old places with new creatures or abilities.
+- Use creature abilities to unlock new paths. This is "ability gating". A simple example is a creature that can clear a blocked path.
+
+**Exploration rules**
+
+- The first region must be easy to read. Use landmarks, paths, and light to guide the player.
+- Players can return to earlier areas. No area is locked forever. **[IDEA — NEEDS APPROVAL]**
+- Fast travel points keep travel short. **[IDEA — NEEDS APPROVAL]**
+- The map shows discovered areas and points of interest. **[ASSUMPTION]**
+- Collection side activities (for example, finding hidden items) are optional. **[IDEA — NEEDS APPROVAL]**
+
+**Open questions**
+
+- How large is the first region? The target must be set by the team. **[IDEA — NEEDS APPROVAL]**
+- Should the continent be one open map or several connected zones? **[IDEA — NEEDS APPROVAL]**
+
+---
+
+## 9. Creature Collection
+
+The player finds and collects creatures across the continent.
+Each creature should be memorable, useful, and linked to a place in the world.
+
+**Collection goals**
+
+- Six original creatures in the first region.
+- Every creature has a clear appearance, a role, and at least one useful ability.
+- The player should want to collect a creature because of what it can do, not only because of its look.
+- Catching should be simple and fair.
+
+**Collection rules (proposals)**
+
+- The player weakens or calms a wild creature, then uses a catching tool or action. **[IDEA — NEEDS APPROVAL]**
+- Creatures live in places that make sense. For example, a creature linked to water lives near water.
+- The player can keep a small active team. The team size is not set yet. **[IDEA — NEEDS APPROVAL]**
+- Collected creatures are recorded in a creature journal. The journal shows basic facts and where the creature was found. **[ASSUMPTION]**
+- Some creatures need a specific ability to reach. This links collection to exploration.
+
+**Six creatures — open design slots**
+
+The six creatures are **not designed yet**. This table only lists the roles the first region needs. The team must approve names and concepts before design work starts. **[IDEA — NEEDS APPROVAL]**
+
+| Slot | Purpose in the game | Design status |
+|---|---|---|
+| Creature 1 | Starter creature. Easy to use. Works for basic movement and puzzles. | Open — needs concept |
+| Creature 2 | Exploration helper. Opens a new path or reaches a new height. | Open — needs concept |
+| Creature 3 | Puzzle helper. Interacts with the environment in a unique way. | Open — needs concept |
+| Creature 4 | Combat helper. Strong against a common enemy type. | Open — needs concept |
+| Creature 5 | Support helper. Helps the team or the player recover. | Open — needs concept |
+| Creature 6 | Rare creature. Harder to find. Tied to restoration. | Open — needs concept |
+
+**Collection rules to avoid in the first release**
+
+- No breeding.
+- No trading.
+- No multiplayer collection features.
+
+---
+
+## 10. Creature Abilities
+
+Creature abilities are the heart of Everwild.
+Every creature should have **meaningful abilities**. Each ability should help the player do at least one of these four things:
+
+| Ability type | What it does | Example of the idea (not final) |
+|---|---|---|
+| Explore | Changes how the player moves or reaches places | Cross a gap, climb, move faster, see far away |
+| Puzzle | Changes the environment | Clear a blockage, light a dark place, move an object |
+| Fight | Helps in battle | Attack, defend, weaken, or support |
+| Restore | Repairs part of the world | Help a sick plant or a broken place recover |
+
+**Ability rules**
+
+- One creature should not be able to do everything. Each creature has a clear purpose.
+- Abilities must be easy to understand from the button and the effect.
+- Abilities used in the world should have a short cooldown or a clear limit. **[ASSUMPTION]**
+- Restoring the world should use creature abilities, not only quest items. **[IDEA — NEEDS APPROVAL]**
+- The team must make sure the player cannot get stuck. There must always be another way to solve a problem. **[ASSUMPTION]**
+
+---
+
+## 11. Combat
+
+Combat is a basic part of the first release. It supports exploration and creature collection. It is not the main focus of the game.
+
+**Combat goals**
+
+- Easy to learn in a few minutes.
+- Clear feedback: the player sees what happened and why.
+- Creature choice matters. Different creatures are good against different enemies.
+- Short battles that fit mobile play sessions.
+
+**Combat model — not chosen yet [IDEA — NEEDS APPROVAL]**
+
+Two main options are on the table:
+
+| Option | Description | Pros | Cons |
+|---|---|---|---|
+| Turn-based | The player and the enemy take turns. The player picks an action for the creature. | Clear, easy on touch screens, good for short sessions | Slower pace |
+| Real-time | The player moves and attacks freely. | More action, fits free camera movement | Harder to control on touch screens |
+
+The team must pick one model before combat design starts.
+
+**Combat rules (for either model)**
+
+- The player controls a small active team of creatures. **[ASSUMPTION]**
+- Creatures have a small set of actions: a basic attack, an ability, and a support action. **[ASSUMPTION]**
+- Enemies are creatures or forces damaged by the Great Withering. **[IDEA — NEEDS APPROVAL]**
+- The player can see enemy strength before a fight starts. **[IDEA — NEEDS APPROVAL]**
+- Losing a battle should not be too harsh. For example, the player returns to a safe point. **[IDEA — NEEDS APPROVAL]**
+- Defeated creatures recover after a short rest or at a safe point. **[ASSUMPTION]**
+
+**Enemy types — first region**
+
+The first region needs a **small number of enemy types**. The target is three to four basic enemy types. **[IDEA — NEEDS APPROVAL]**
+
+| Enemy role | Purpose | Design status |
+|---|---|---|
+| Basic enemy | Teaches the combat basics | Open — needs concept |
+| Ranged or evasive enemy | Rewards using different creatures | Open — needs concept |
+| Strong enemy | A mini-boss or roadblock | Open — needs concept |
+| Withering force | Linked to the story and restoration | Open — needs concept |
+
+---
+
+## 12. Progression
+
+Everwild has two kinds of progression: the **guardian** and the **creatures**.
+
+**Guardian progression**
+
+- The guardian earns experience from exploration, collection, quests, and battles.
+- Higher guardian levels unlock new features or improve the guardian. Details are open. **[IDEA — NEEDS APPROVAL]**
+- The guardian gains new tools that help with exploration. Examples: better movement or new ways to use creature abilities. **[IDEA — NEEDS APPROVAL]**
+
+**Creature progression**
+
+- Creatures earn experience in battle and from use.
+- Creatures learn or improve abilities as they grow. Details are open. **[IDEA — NEEDS APPROVAL]**
+- Do creatures evolve or change form? Not decided. **[IDEA — NEEDS APPROVAL]**
+
+**World progression**
+
+- Restoring parts of the world is a visible sign of progress.
+- Each restored area can open new paths, creatures, or quests. **[IDEA — NEEDS APPROVAL]**
+
+**Progression rules**
+
+- Progress must be clear to the player. Show what was gained after each step.
+- No pay-to-win. No paid shortcuts that skip the game.
+- The player should never feel punished for exploring.
+
+**Saving progress**
+
+- The game saves progress automatically. **[ASSUMPTION]**
+- The player can have at least one save slot. More slots are optional. **[IDEA — NEEDS APPROVAL]**
+- The save file stores: guardian progress, collected creatures, quest progress, restored areas, and position. **[ASSUMPTION]**
+- Saving must work offline and must not lose data if the app closes. This is a hard requirement.
+
+---
+
+## 13. Story Premise
+
+> **Draft story. This is not final canon.**
+
+A mysterious event called the **Great Withering** disrupted the natural balance of the continent.
+Parts of the world lost their energy. Creatures moved, changed, or went into hiding. Some places became dangerous.
+
+The player becomes a **guardian**. A guardian helps the land and the creatures recover.
+The player discovers creatures, earns their trust, and uses their abilities to restore parts of the world.
+
+**Tone**
+
+- Hopeful, not dark.
+- Mystery and wonder instead of fear.
+- The player is a helper, not a soldier.
+
+**Guided questions for the writers [NEEDS APPROVAL]**
+
+- What caused the Great Withering? The cause is **not decided**.
+- Who or what is a guardian? The role is **not fully defined**.
+- Is there a main villain, an organization, or no villain at all? **Not decided**.
+- How do the six creatures connect to the story? **Not decided**.
+- How much story is told in the first release? **Not decided**.
+
+**Story rules for this stage**
+
+- Do not treat this premise as final canon.
+- Do not design final creature names or story details until the team approves the premise.
+- Keep the first release story short and clear. It needs to fit a small questline.
+
+---
+
+## 14. Art Direction
+
+**Visual goals**
+
+- A stylized 3D fantasy world. Realistic graphics are not the goal. **[IDEA — NEEDS APPROVAL]**
+- Readable shapes and colors so players can find paths, creatures, and points of interest.
+- A clear visual difference between healthy places and places damaged by the Great Withering.
+- Restoring an area should be easy to see: more color, more life, more light. **[IDEA — NEEDS APPROVAL]**
+- Creatures should have simple, strong silhouettes that are easy to recognize on a phone screen.
+
+**Performance goals**
+
+- Graphics must fit mid-range phones.
+- Use a clean, simple style that ages well and is cheaper to produce than realistic art.
+
+**Open art questions [NEEDS APPROVAL]**
+
+- Overall color palette and mood.
+- Creature art style.
+- Guardian character style.
+- How the Great Withering looks and feels.
+
+---
+
+## 15. Audio Direction
+
+**Audio goals**
+
+- Music and sound should support a calm, adventurous, and hopeful feeling.
+- Each area should have its own mood.
+- Damaged areas should sound quiet or thin. Restored areas should sound full and alive. **[IDEA — NEEDS APPROVAL]**
+- Creatures need clear, friendly sounds that help the player recognize them.
+- Important actions need clear sound feedback, for example: catching a creature, using an ability, winning a battle.
+
+**Open audio questions [NEEDS APPROVAL]**
+
+- Music style and instruments.
+- Voice-over: none is planned for the first release. **[ASSUMPTION]**
+- How much sound content the first region needs.
+
+---
+
+## 16. First-Release Scope
+
+The first playable version is a small, complete slice of the game.
+It proves the core idea: explore, collect, use creature abilities, and restore the world.
+
+**In scope**
+
+| Feature | Target |
+|---|---|
+| Playable region | One explorable region |
+| Creatures | Six original creatures |
+| Enemy types | A small number (target: three to four) |
+| Story | One short questline |
+| Combat | Basic combat |
+| Collection | Basic creature collection and a simple journal |
+| Progression | Simple progression for the guardian and creatures |
+| Saving | Save and load progress |
+| Platforms | Android and iOS |
+| Players | Single player only |
+
+**Out of scope for the first release**
+
+- Multiplayer
+- Trading
+- Breeding
+- Live-service systems, battle passes, or seasonal content
+- Online accounts
+- In-app purchases that affect gameplay balance
+
+**Scope rules**
+
+- Do not add features that are not needed to prove the core loop.
+- The first release must be finishable and stable before new features are added.
+- Every feature in the table above needs a clear owner and a test plan before production starts. **[IDEA — NEEDS APPROVAL]**
+
+---
+
+## 17. Future Possibilities
+
+These ideas are **not planned** for the first release. They are only possibilities for later. Each one needs approval and its own plan. **[IDEA — NEEDS APPROVAL]**
+
+- More regions on the large continent.
+- More creatures beyond the first six.
+- Deeper exploration puzzles that use creature abilities.
+- A larger story that answers the open questions about the Great Withering.
+- More ways to restore the world and make it change visually.
+- Optional online features. Multiplayer, trading, and breeding remain out of scope until the team decides otherwise for a later product.
+
+---
+
+## 18. Open Decisions
+
+The team must decide these items before production design is final:
+
+| # | Decision | Status |
+|---|---|---|
+| 1 | Game engine and tools | Open |
+| 2 | Combat model: turn-based or real-time | Open |
+| 3 | Size and structure of the first region | Open |
+| 4 | The six creature concepts and names | Open |
+| 5 | Enemy concepts | Open |
+| 6 | Story details and cause of the Great Withering | Open |
+| 7 | Art style and audio style | Open |
+| 8 | Whether creatures evolve or change form | Open |
+| 9 | Size of the active creature team | Open |
+| 10 | Target age rating | Open |
