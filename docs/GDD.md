@@ -1,6 +1,6 @@
 # Everwild — Game Design Document
 
-**Status:** Draft v0.6
+**Status:** Draft v0.7
 **Platform:** Android and iOS
 **Document owner:** Everwild team
 **Last updated:** December 15, 2026
@@ -9,8 +9,8 @@
 > This is an early design draft. It describes the direction of the game, not final rules.
 > Items marked **[ASSUMPTION]** are reasonable guesses that still need approval.
 > Items marked **[IDEA — NEEDS APPROVAL]** are proposals that the team has not agreed on yet.
-> Creature designs, names, and story details are **not final**. The team must approve them before art or writing starts.
-> All creature names, species, and abilities suggested so far are provisional concepts, not approved canon.
+> Cindrel is the first approved creature design (Section 12.1). Other creature designs, names, and story details are **not final**. The team must approve them before art or writing starts.
+> All other creature names, species, and abilities suggested so far are provisional concepts, not approved canon.
 > See Section 21 for the version history.
 
 ---
@@ -23,7 +23,7 @@ The continent is **one seamless open world**. The player moves between natural e
 The player discovers creatures, earns their trust, and builds a small team. Everwild uses the **Hybrid Bonding and Recruitment System** for creature collection. See Section 9.
 Creatures help the player explore, solve environmental puzzles, fight enemies, and restore damaged parts of the world.
 
-Creatures belong to **six elements**: **Ember, Tide, Bloom, Terra, Zephyr, and Aether**. The first release has 18 original creatures: 15 single-element creatures and 3 dual-element creatures. See Section 11 and Section 12.
+Creatures belong to **six elements**: **Ember, Tide, Bloom, Terra, Zephyr, and Aether**. The first release has 18 original creatures: 15 single-element creatures and 3 dual-element creatures. See Section 11 and Section 12. Cindrel is the first fully documented creature. See Section 12.1.
 
 The full continent is the long-term goal. The first playable version covers one region of it. See Section 18.
 
@@ -205,7 +205,7 @@ Everwild takes place on **one enormous fantasy continent**. The continent is **o
 - **Abilities shape discovery.** Creature abilities help the player interact with the world and find new places, paths, and creatures.
 - **Creatures are discovered, not only collected.** The player finds creatures in the open world, interacts with them, learns their preferences, and earns their trust. Bonding and Special Recruitment are tied to exploration. See Section 9.
 - **Open does not mean lost.** Use landmarks, paths, and light to guide the player. The first playable region must be easy to read.
-- **Elements in the world.** All six elements have useful applications in exploration, combat, and world restoration. Elemental creature abilities help the player interact with the world and find new places. See Section 11.
+- **Elements in the world.** All six elements have useful applications in exploration, combat, and world restoration. Elemental creature abilities help the player interact with the world and find new places. See Section 11. Cindrel (Ember) has the first documented exploration ability, Ignite. It lights designated compatible objects only. See Section 12.1.
 - **Visible recovery.** Restoring a place should change how it looks and how it plays. See Section 14.
 
 **Exploration goals**
@@ -290,6 +290,8 @@ The approved flow is: find a creature, interact with it, learn its preferences, 
 - The unique encounters, quests, challenges, and special conditions for each creature.
 - How the player learns what a creature needs.
 
+Cindrel is the first creature with a documented bonding and recruitment concept. It uses Bonding and Friendship with a short curiosity-based encounter. The concept is a design recommendation that still needs approval. See Section 12.1.
+
 These example ideas are for discussion only. They are **not final**:
 
 - A creature that needs help with a specific environmental puzzle. **[IDEA — NEEDS APPROVAL]**
@@ -314,7 +316,9 @@ The first-release roster is defined in Section 12: 18 original creatures, made o
 - **Single-element creatures (15):** Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, and Aether 2.
 - **Dual-element creatures (3):** Ember + Zephyr, Tide + Aether, and Bloom + Terra.
 
-Individual creature names, species, abilities, and designs are **not approved yet**. All previously suggested creature names, species, and abilities are provisional concepts, not canon.
+Cindrel is the first fully documented and approved creature design. See Section 12.1.
+
+Names, species, abilities, and designs for the other 17 creatures are **not approved yet**. All previously suggested creature names, species, and abilities are provisional concepts, not canon.
 
 **Collection rules to avoid in the first release**
 
@@ -344,9 +348,16 @@ Every creature should have **meaningful abilities**. Each ability should help th
 - Restoring the world should use creature abilities, not only quest items. **[IDEA — NEEDS APPROVAL]**
 - The team must make sure the player cannot get stuck. There must always be another way to solve a problem. **[ASSUMPTION]**
 - In real-time combat, the player activates creature abilities during the fight. See Section 13.
-- Every creature must have a distinct combat role and combat abilities. The 18 combat roles are not designed yet. **[IDEA — NEEDS APPROVAL]**
+- Every creature must have a distinct combat role and combat abilities. Cindrel's combat role and ability are designed (Section 12.1). The other 17 combat roles are not designed yet. **[IDEA — NEEDS APPROVAL]**
 - Every element should have useful applications in combat, exploration, and world restoration. See Section 11.
 - Abilities should show the creature's element in how they look and work. How this is shown is open. **[IDEA — NEEDS APPROVAL]**
+
+**First documented creature ability set — Cindrel [APPROVED]**
+
+- **Ember Dash:** Cindrel's signature combat ability. It dashes toward an enemy and leaves a short-lived trail of glowing embers. See Section 12.1 and Section 13.
+- **Ignite:** Cindrel's exploration ability. It lights designated compatible objects such as unlit torches, campfires, and Ember-powered mechanisms. See Section 12.1.
+
+Numerical values for these abilities are not set. They need combat-system and implementation testing. **[IDEA — NEEDS APPROVAL]**
 
 ---
 
@@ -378,6 +389,7 @@ All elements should have useful applications in combat, exploration, and world r
 | World restoration | Every element has a role in restoring parts of the world. |
 
 - The exact exploration and restoration applications for each element are not set yet. **[IDEA — NEEDS APPROVAL]**
+- Ember has its first documented exploration application: Cindrel's Ignite. See Section 12.1.
 - Whether enemies also use the six elements is not decided. **[IDEA — NEEDS APPROVAL]**
 
 **Creature Element Identities — DECIDED**
@@ -430,13 +442,13 @@ There are three planned dual-element creatures:
 
 These combinations are approved as the distribution plan. Individual names, species, personalities, abilities, rarity, and recruitment conditions remain undecided.
 
-**Roster table (design slots only)**
+**Roster table (slots and design status)**
 
-All 18 creatures are **not designed yet**. This table lists the element slots from the approved decisions. It does not assign names, species, abilities, or rarity.
+Cindrel is the first designed creature (Ember). The other 17 creatures are **not designed yet**. This table lists the element slots from the approved decisions. It does not assign names, species, abilities, or rarity to the open slots.
 
 | Element | Single-element slots | Dual-element slots |
 |---|---:|---|
-| Ember | 3 | Ember + Zephyr: 1 |
+| Ember | 3 (Cindrel + 2 open) | Ember + Zephyr: 1 |
 | Tide | 3 | Tide + Aether: 1 |
 | Bloom | 3 | Bloom + Terra: 1 |
 | Terra | 2 | — |
@@ -449,17 +461,277 @@ All 18 creatures are **not designed yet**. This table lists the element slots fr
 - Every creature has an element identity. Most creatures have one primary element. Only a small minority have two elements. See Section 11.
 - Dual-element creatures are exceptional. They provide distinctive interactions, not automatically greater power.
 - Single-element creatures must remain valuable and viable.
-- Creature names, species, individual abilities, rarity assignments, and recruitment conditions are not approved yet.
-- All creature names, species, and abilities suggested in earlier drafts or discussions are **provisional concepts**, not approved canon.
+- Cindrel is the first approved creature design. See Section 12.1.
+- Names, species, individual abilities, rarity assignments, and recruitment conditions for the other 17 creatures are not approved yet.
+- All other creature names, species, and abilities suggested in earlier drafts or discussions are **provisional concepts**, not approved canon.
+
+### 12.1 Creature #01 — Cindrel [APPROVED DESIGN]
+
+**Design status**
+
+Cindrel is the first fully documented creature in Everwild. The core concept, appearance, personality traits, signature combat ability (Ember Dash), and exploration ability (Ignite) are approved. The behavior, bonding, recruitment, rarity, and animation details below are design recommendations that need team approval. Numerical balance values are not set and need combat-system testing. **[IDEA — NEEDS APPROVAL]**
+
+| Field | Design |
+|---|---|
+| Name | Cindrel (approved) |
+| Roster slot | Single-element Ember (1 of 3 Ember slots) |
+| Element | Ember (single-element) |
+| Species concept | Fox-like fantasy creature |
+| Body type | Quadruped |
+| Size | Medium-small |
+| Combat role | Agile attacker |
+| Personality | Playful, curious, brave, and loyal |
+| Starter status | Not decided |
+
+**Short introduction**
+
+Cindrel is a bright, fox-like Ember creature with a living flame at the tip of its tail. It is curious about everything and loves to play. It bravely stands by its guardian once it has chosen a companion. It is an agile fighter and can light old torches and Ember mechanisms.
+
+**Appearance — APPROVED**
+
+- **Fur:** natural russet-orange fur with a soft, readable texture.
+- **Tail:** a distinctive tail with a glowing flame at its tip.
+- **Markings:** subtle glowing ember markings on selected areas, mainly the shoulders and legs.
+- **Eyes:** warm, expressive eyes.
+- **Silhouette:** a recognizable fox-like silhouette with pointed ears, a slim body, and the tail flame.
+- **Build:** balanced medium-small proportions and natural, functional quadruped anatomy.
+- **Living flame:** the tail flame and the markings must feel like natural parts of the creature, not decorative attachments.
+- **Readability:** the markings must stay subtle enough that the fur, face, and silhouette remain clear.
+- **Flame state:** the flame becomes brighter during combat and softer while resting.
+
+**Avoid:**
+
+- excessively large heads;
+- overly childish proportions;
+- fire covering the entire body;
+- unnecessary armor, accessories, or decorative objects;
+- a generic fox design that could be mistaken for an existing commercial creature.
+
+**Personality and behavior — APPROVED TRAITS**
+
+| Trait | Observable behavior | Production approach |
+|---|---|---|
+| Playful | Pounces at small embers, chases glowing pebbles, and bows its front body to invite play. | Reuses a small set of idle and play animations. |
+| Curious | Investigates unfamiliar objects and places. It tilts its head, sniffs, and circles new things. | Simple interest triggers near objects and sounds. |
+| Brave | Does not easily retreat from danger. It holds its ground and steps between the guardian and a threat. | Stance and warning poses. No new combat system. |
+| Loyal | Shows more affection as its bond with the guardian grows. It stays close and greets the guardian with excitement. | Greeting and proximity behaviors tied to bonding progress. |
+
+Loyalty is not given automatically at recruitment. At recruitment, Cindrel can be friendly and curious. Deep loyalty and affectionate behavior develop through bonding. See Section 9 and Section 14.
+
+**Signature combat ability — Ember Dash [APPROVED CONCEPT]**
+
+*Description*
+
+Cindrel rapidly dashes toward an enemy and leaves a short-lived trail of glowing embers. Ember Dash is its defining combat move and shows its role as an agile attacker.
+
+*Gameplay purpose*
+
+- Close distance quickly.
+- Start a fight, cross a short gap in combat, or reposition around an enemy.
+- Reward timing and positioning, not only raw damage.
+
+*Attack behavior*
+
+- Cindrel makes one fast pass along the dash path.
+- The dash damages each enemy it passes once per use.
+- The dash does not stun-lock an enemy or cause lasting damage over time. **[IDEA — NEEDS APPROVAL]**
+- Enemies can block, dodge, or punish a badly timed dash. See "Limitations and counterplay".
+
+*Movement behavior*
+
+- Ember Dash is a short, rapid dash over the ground.
+- In combat, the player activates Ember Dash with the ability button. The recommended targeting rule is: dash toward the nearest enemy in front of Cindrel, or in the guardian's facing direction when no enemy is in front. **[IDEA — NEEDS APPROVAL]**
+- Cindrel cannot dash through walls, cliffs, or other solid obstacles. It stops at the obstacle.
+- Ember Dash is a short combat dash. It does not replace exploration movement or open new paths.
+- After the dash, Cindrel returns to normal movement and moves back toward the guardian.
+
+*Visual effects*
+
+- A short trail of glowing embers marks the dash path. The trail fades quickly.
+- Cindrel's tail flame flares brighter at the start and during the dash, then returns to its normal brightness.
+- A short wind-up cue shows that the dash is about to start.
+- Effects stay clear and light so they do not hide the guardian or the enemy on a phone screen.
+
+*Animation requirements*
+
+- Wind-up pose: Cindrel crouches and its flame flares.
+- Dash pose: a stretched, fast forward run.
+- Recovery pose: a short stop and turn back toward the guardian.
+- Hit frame on the dash path.
+
+*With the guardian's real-time combat*
+
+- The guardian keeps direct control at all times. The player activates Ember Dash when it helps the fight.
+- Cindrel returns to fighting alongside the guardian after the dash. The dash does not lock the guardian's movement.
+- Ember is one factor in the fight. Situational elemental interactions still apply. See Section 11 and Section 13.
+
+*Limitations and counterplay*
+
+- The dash has a short range. It cannot cross the whole battlefield. **[ASSUMPTION]**
+- The ability needs a cooldown. The exact cooldown is not set. **[IDEA — NEEDS APPROVAL]**
+- Cindrel cannot use Ember Dash while it is recovering, staggered, or unable to act.
+- Cindrel does not get full invulnerability during the dash. If the team adds a short evade window, it must stay small and readable. **[IDEA — NEEDS APPROVAL]**
+- Enemies can block, shield, or sidestep the dash. A dash that ends next to a strong enemy leaves Cindrel open to a counterattack.
+- Obstacles block the dash.
+- The ability is a strong gap closer, not a method to win every fight.
+
+*Balance values — not set*
+
+Damage, cooldown, dash distance, dash speed, wind-up time, recovery time, and any evade window are not set. They need testing in the combat system. Do not treat them as final. **[IDEA — NEEDS APPROVAL]**
+
+*Mobile readability*
+
+- The ember trail is bright, short, and focused on one line.
+- A clear sound cue starts the dash.
+- The camera stays stable and does not shake heavily.
+- The wind-up cue is visible enough for the player to read the action.
+
+**Exploration ability — Ignite [APPROVED CONCEPT]**
+
+*Description*
+
+Cindrel uses its Ember energy to ignite designated compatible environmental objects. Examples are unlit torches, campfires, and specially designed Ember-powered mechanisms.
+
+*How the player recognizes a compatible object*
+
+- Compatible objects show a clear visual cue when Cindrel is the active companion and the player is close enough. For example: a soft ember shimmer, small ember motes, and an ignite icon.
+- The cue uses a shape and an icon, not only color, so it stays clear for color-blind players. **[ASSUMPTION]**
+- Objects that are not compatible show no cue. Ignite does nothing on them.
+
+*How the player commands Cindrel*
+
+- The player moves near a compatible object.
+- A short prompt appears on the interact or ability button.
+- The player presses the button. Cindrel moves to the object if it is near and has a clear path.
+- Ignite works outside combat. Its use in combat is not planned for the first release. **[IDEA — NEEDS APPROVAL]**
+
+*Cindrel animation*
+
+- Cindrel hops or steps toward the object.
+- It raises its tail and sends the tail flame or a small ember puff to the object, then hops back.
+- The action is short and easy to read.
+
+*Flame effect*
+
+- The object lights with a warm, stylized flame and a small burst of ember particles.
+- The effect is local to the object. It does not spread.
+- A lit torch or campfire stays lit. A lit Ember mechanism activates.
+- Lit objects should stay lit in the save file. **[ASSUMPTION]**
+
+*Success feedback*
+
+- The object lights.
+- A clear sound plays.
+- Cindrel makes a happy reaction, such as a tail flick and a small hop.
+- A short visual confirmation shows that the interaction is complete. A large pop-up is not needed.
+
+*Limitations and rules*
+
+- Ignite works only on designated compatible objects. It is not a free fire system.
+- It must not burn forests, towns, characters, enemies, or unrelated scenery.
+- It does not use a fire-spread or physics simulation. Each object uses a simple lit or unlit state.
+- Ignite cannot damage enemies.
+- Objects that are wet, blocked, or damaged can reject Ignite with clear feedback. The exact rules are open. **[IDEA — NEEDS APPROVAL]**
+- If an object is required for progress, the team must make sure there is another way to solve the problem or that Cindrel is available. The player must not get stuck. See Section 10.
+- Some compatible objects may also support world restoration. For example, relighting an old Ember brazier in a damaged place. This uses the same Ignite interaction and adds no new system. **[IDEA — NEEDS APPROVAL]**
+
+**Memorable visual identity — recommendation [IDEA — NEEDS APPROVAL]**
+
+Cindrel's identity combines a clean fox-like silhouette with a living tail flame and small ember markings. The face and fur stay readable. The flame shows its mood and energy: soft at rest, bright in combat, and excited during play. The design avoids a generic fox look by tying the flame and markings to the creature's body and behavior.
+
+**Idle behavior — recommendation [IDEA — NEEDS APPROVAL]**
+
+- At rest, Cindrel sits with a soft tail flame and flicks its ears toward nearby sounds.
+- It sometimes pounces at a small ember or a leaf.
+- It tilts its head when it sees an unfamiliar object.
+- The idle set uses a small number of short loops so several creatures can share the same production method.
+
+**Movement and locomotion — recommendation [IDEA — NEEDS APPROVAL]**
+
+- Cindrel moves with a light, springy trot and a quick run.
+- It turns tightly and changes direction fast, which shows its agile nature.
+- Its tail flame trails softly behind it when it runs.
+- The tail flame grows brighter when it runs or dashes.
+
+**Combat behavior — recommendation [IDEA — NEEDS APPROVAL]**
+
+- Cindrel circles enemies and looks for a chance to strike.
+- It uses Ember Dash to close gaps and to get out of trouble.
+- It stays mobile and does not stand still for long.
+- It stays near the guardian between attacks.
+
+**Bonding interaction concept — recommendation [IDEA — NEEDS APPROVAL]**
+
+Cindrel bonds through calm, playful interaction. The player can respond to its play signals in a few simple ways:
+
+- **Play:** Cindrel bows to invite play. The player answers with a simple play interaction. Cindrel pounces at a small ember or rolls it back.
+- **Curiosity:** Cindrel shows interest in a new object. The player can stay calm and let it investigate. Rushing or acting aggressively does not help.
+- **Help:** Cindrel may need small help, such as a clear path or a lit object. Helping it raises its trust.
+- **Presence:** Staying near Cindrel and exploring together slowly builds the bond.
+
+Cindrel likes warmth, small glowing objects, and play. Loud or aggressive behavior slows the bond. The exact bonding method, bond levels, and progress display are still open. See Section 9 and Section 14.
+
+**Recruitment encounter concept — recommendation [IDEA — NEEDS APPROVAL]**
+
+Cindrel uses Bonding and Friendship, not Special Recruitment. Its first encounter uses a small, reusable "curiosity" framework that other creatures can also use.
+
+1. **Discovery:** The player finds Cindrel playing with small embers near an unlit Ember brazier or torch in its natural habitat.
+2. **First contact:** Cindrel is curious, not hostile. It bounds closer, darts back, and watches the player. It reacts to the player's movement and to nearby objects.
+3. **Shared activity:** Cindrel wants to light the old brazier, but a simple obstacle blocks it, for example a fallen branch or loose debris. The player removes the obstacle with a normal interaction.
+4. **Earned trust:** Cindrel lights the brazier itself with Ignite and reacts with joy. It then accepts the player and joins as a companion.
+
+The encounter uses only existing interactions: movement, a simple object interaction, and the creature's own ability. It does not need a long quest chain or repeated button presses. After recruitment, loyalty still grows through bonding. It is not granted all at once. The exact steps and location are open. **[IDEA — NEEDS APPROVAL]**
+
+**Rarity recommendation — recommendation [IDEA — NEEDS APPROVAL]**
+
+Recommended rarity: **Common** (low rarity, easy to find in its habitat).
+
+Reasoning: Cindrel is an approachable early Ember creature. Its combat role is simple to learn, its Ignite ability is straightforward, and its bonding loop is light. It works as a friendly first partner or an early team member. It is not a rare or exceptional creature. The rarity system and its categories are not defined yet. This recommendation needs approval. See Section 20.
+
+**Animation requirements — recommendation [IDEA — NEEDS APPROVAL]**
+
+A small set of animations covers exploration, combat, and bonding:
+
+- idle loop with soft tail flame;
+- curious or alert reaction (head tilt, ear turn);
+- playful greeting;
+- trot and run;
+- Ember Dash: wind-up, dash, and recovery;
+- Ignite: reach and light;
+- light attack or pounce;
+- hit reaction;
+- rest or sleep with a soft flame;
+- bonding or play reaction.
+
+The exact count, length, rigging method, and mobile animation budget are open. See Section 16 and Section 20. **[IDEA — NEEDS APPROVAL]**
+
+**Cindrel gameplay and world integration**
+
+- **Combat:** an agile Ember attacker that closes distance with Ember Dash.
+- **Exploration:** uses Ignite to light compatible objects and solve simple environmental interactions.
+- **Bonding:** its playful, curious, and brave behavior, plus its earned loyalty, makes it feel like a living companion.
+
+These three parts support each other. Its curiosity leads it to interesting objects, Ignite makes those objects useful, and Ember Dash gives it a clear role in real-time combat. Its personality is part of what the player sees in all three areas.
+
+**Cindrel details that remain open [IDEA — NEEDS APPROVAL]**
+
+- Approval of the behavior, bonding, recruitment, rarity, and animation recommendations in this section.
+- Ember Dash numerical values: damage, cooldown, range, speed, wind-up, and recovery times. These need combat testing.
+- Ember Dash targeting method, and whether Cindrel gets a short evade window or can be interrupted during the dash.
+- Cindrel's basic attack set and other combat details beyond Ember Dash.
+- Ignite implementation details: the list of compatible objects, prompt display, blocked or wet object rules, and how lit objects are saved.
+- Bonding preferences, bond progress, and final recruitment conditions.
+- Starter status for Cindrel. This is not decided.
 
 **Open roster details [IDEA — NEEDS APPROVAL]**
 
-- Names, species, visual concepts, and personalities for all 18 creatures.
-- Individual abilities, combat roles, and exploration and restoration uses for each creature.
-- Rarity assignments for each creature.
-- Recruitment approach (Bonding and Friendship or Special Recruitment) and conditions for each creature.
-- The starter creature, if the first release has one.
-- Body types and preferences for each creature. See Section 16 for anatomy direction.
+- Names, species, visual concepts, and personalities for the other 17 creatures.
+- Individual abilities, combat roles, and exploration and restoration uses for the other 17 creatures.
+- Rarity assignments for the other 17 creatures.
+- Recruitment approach (Bonding and Friendship or Special Recruitment) and conditions for the other 17 creatures.
+- The starter creature, if the first release has one. Cindrel's starter status is **not decided**.
+- Body types and preferences for the other 17 creatures. See Section 16 for anatomy direction.
+- Cindrel details that still need approval or testing. See Section 12.1.
 
 ---
 
@@ -494,6 +766,14 @@ The team has selected **real-time combat**. This decision replaces the earlier t
 - Elemental effectiveness depends on the individual abilities, the enemy's behavior, and the environmental circumstances.
 - A companion creature's element is one factor in a fight, together with movement, timing, dodging, positioning, and ability selection.
 - No creature should win a fight only because of its element.
+
+**Documented creature combat ability — Cindrel: Ember Dash [APPROVED concept; values open]**
+
+- **Role:** agile Ember attacker that closes distance quickly.
+- **Ability:** Cindrel dashes toward an enemy and leaves a short-lived trail of glowing embers.
+- The guardian activates Ember Dash during real-time combat.
+- Full design, readability rules, and counterplay: Section 12.1.
+- Damage, cooldown, range, speed, and timing values are not set. They need combat-system testing. **[IDEA — NEEDS APPROVAL]**
 
 **Draft combat flow [IDEA — NEEDS APPROVAL]**
 
@@ -534,7 +814,7 @@ The following details are not approved yet. Do not treat them as final.
 
 - Keep the rule set small. A small team must be able to build, test, and balance it.
 - Prefer a few clear, readable actions over many complex systems.
-- Every creature must have a distinct combat role. The 18 combat roles are not designed yet.
+- Every creature must have a distinct combat role. Cindrel's combat role is designed (Section 12.1). The other 17 combat roles are not designed yet.
 - Enemies are creatures or forces damaged by the Great Withering. **[IDEA — NEEDS APPROVAL]**
 - The player can see enemy strength before a fight starts. **[IDEA — NEEDS APPROVAL]**
 - Combat must stay readable on a phone screen. The player must see the guardian, the companion, the enemy, and danger warnings clearly. **[ASSUMPTION]**
@@ -711,7 +991,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 | Feature | Target |
 |---|---|
 | Playable area | One region of the continent. This is a slice of the seamless open world, not the full continent. |
-| Creatures | 18 original creatures: 15 single-element (Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, Aether 2) and 3 dual-element (Ember + Zephyr, Tide + Aether, Bloom + Terra). See Section 12. |
+| Creatures | 18 original creatures: 15 single-element (Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, Aether 2) and 3 dual-element (Ember + Zephyr, Tide + Aether, Bloom + Terra). Cindrel is the first fully documented creature (Section 12.1). The other 17 creatures are not designed yet. See Section 12. |
 | Elements | Six elements: Ember, Tide, Bloom, Terra, Zephyr, and Aether (Section 11) |
 | Creature art, anatomy, and animation | Premium Stylized Fantasy 3D; balanced proportions; animations that respect anatomy, weight, and movement style (Section 16) |
 | Enemy types | A small number (target: three to four) |
@@ -739,7 +1019,7 @@ It proves the core idea: explore, collect, use creature abilities, and restore t
 - Every feature in the table above needs a clear owner and a test plan before production starts. **[IDEA — NEEDS APPROVAL]**
 - Combat in the first release uses the real-time model in Section 13. Turn-based combat is not in scope.
 - The first release uses the one seamless open world structure from Section 8. It does not include the whole continent. The rest of the continent is future work.
-- The first release includes all six elements and targets the 18-creature roster in Section 12. Final creature concepts must be approved before art production starts. **[IDEA — NEEDS APPROVAL]**
+- The first release includes all six elements and targets the 18-creature roster in Section 12. Cindrel is the first documented creature (Section 12.1). The other 17 creature concepts and the remaining Cindrel recommendations must be approved before art production starts. **[IDEA — NEEDS APPROVAL]**
 
 ---
 
@@ -777,6 +1057,10 @@ This section separates **finalized design decisions** from **unresolved implemen
 | Elemental system | Six elements: Ember, Tide, Bloom, Terra, Zephyr, and Aether. Situational interactions, not a rigid weakness chart. Elemental effectiveness depends on individual abilities, enemy behavior, and environmental circumstances. All elements have uses in combat, exploration, and world restoration. | 11 |
 | Creature element identities | Most creatures have one primary element. A small minority have two elements, with a primary and a secondary element. Dual-element creatures give distinctive interactions, not automatically greater power. Single-element creatures stay valuable and viable. | 11 |
 | Roster targets | Target of 18 original creatures: 15 single-element and 3 dual-element. Single-element distribution: Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, Aether 2. Dual-element combinations: Ember + Zephyr, Tide + Aether, Bloom + Terra. | 12 |
+| Cindrel — identity | Creature #01: Cindrel. Single-element Ember, fox-like quadruped, medium-small size. Agile attacker combat role. Personality: playful, curious, brave, and loyal. Starter status is not decided. | 12.1 |
+| Cindrel — appearance | Natural russet-orange fur, a tail with a glowing flame at its tip, subtle glowing ember markings on the shoulders and legs, warm expressive eyes, and a recognizable fox-like silhouette. Balanced medium-small proportions and functional quadruped anatomy. The flame brightens in combat and softens at rest. The markings stay subtle so the fur, face, and silhouette stay readable. | 12.1 |
+| Cindrel — combat ability | Ember Dash: a fast dash toward an enemy that leaves a short-lived trail of glowing embers. Damage, cooldown, range, speed, and timing values are open and need combat testing. | 12.1 |
+| Cindrel — exploration ability | Ignite: lights designated compatible objects such as unlit torches, campfires, and Ember-powered mechanisms. It does not burn other objects or scenery. | 12.1 |
 
 **Unresolved implementation details [IDEA — NEEDS APPROVAL]**
 
@@ -786,14 +1070,14 @@ This section separates **finalized design decisions** from **unresolved implemen
 | 2 | Size of the first playable region and the full continent | Open |
 | 3 | Environments (biomes) for the first playable region | Open |
 | 4 | Technical approach for seamless travel (background loading, world streaming, level of detail, mobile optimization) | Open — under investigation |
-| 5 | Names, species, visual concepts, and personalities for the 18 creatures | Open |
-| 6 | Individual abilities, combat roles, and exploration and restoration uses for each creature | Open |
+| 5 | Names, species, visual concepts, and personalities for the other 17 creatures (Cindrel is designed) | Open |
+| 6 | Individual abilities, combat roles, and exploration and restoration uses for the other 17 creatures (Cindrel is designed) | Open |
 | 7 | Exact rules for situational elemental interactions, and how the game shows them to the player | Open |
 | 8 | Element icons, colors, and how elements appear on creatures and in the journal | Open |
 | 9 | Whether enemies also use the six elements | Open |
-| 10 | Rarity assignments for each creature | Open |
-| 11 | Recruitment approach and conditions for each creature | Open |
-| 12 | Starter creature, if the first release has one | Open |
+| 10 | Rarity system and rarity assignments for each creature (Cindrel has a recommendation only) | Open |
+| 11 | Recruitment approach and conditions for each creature (Cindrel has a recommendation only) | Open |
+| 12 | Starter creature, if the first release has one (Cindrel's starter status is not decided) | Open |
 | 13 | Bonding method, bonding levels, and how trust is shown | Open |
 | 14 | Number of creatures the player can carry, and how the companion is chosen | Open |
 | 15 | Whether creatures evolve or change form | Open |
@@ -804,10 +1088,15 @@ This section separates **finalized design decisions** from **unresolved implemen
 | 20 | Combat balance values: health, damage, cooldowns, and timings | Open |
 | 21 | Detailed art style beyond Premium Stylized Fantasy 3D, color palette, and audio style | Open |
 | 22 | Guardian character style, and how the Great Withering looks and feels | Open |
-| 23 | Specific creature designs, material details, and elemental effect designs | Open |
-| 24 | Animation details: number of animations per creature, rigging method, and animation budgets for mobile | Open |
+| 23 | Specific creature designs, material details, and elemental effect designs (beyond Cindrel's approved design) | Open |
+| 24 | Animation details: number of animations per creature, rigging method, and animation budgets for mobile (Cindrel's list is a recommendation) | Open |
 | 25 | Story details and the cause of the Great Withering | Open |
 | 26 | Target age rating | Open |
+| 27 | Cindrel behavior, bonding, recruitment, and animation recommendations | Open — recommendations need approval |
+| 28 | Ember Dash numerical values: damage, cooldown, range, speed, and timing windows | Open — needs combat testing |
+| 29 | Ember Dash targeting method, and whether Cindrel can be interrupted or evaded during the dash | Open |
+| 30 | Ignite implementation details: compatible object list, prompt display, blocked or wet object rules, and saved lit state | Open |
+| 31 | Cindrel basic attack set and other combat details beyond Ember Dash | Open |
 
 ---
 
@@ -821,3 +1110,4 @@ This section separates **finalized design decisions** from **unresolved implemen
 | v0.4 | December 15, 2026 | Finalized the Hybrid Bonding and Recruitment System for creature collection. Marked the stylized, polished 3D visual direction as decided. Added this version history. |
 | v0.5 | December 15, 2026 | Finalized the six-element system with situational interactions, creature element identities, the 18-creature roster targets, Premium Stylized Fantasy 3D creature art direction, balanced-proportion anatomy, and animation rules. Flagged a roster number check for approval. Split the decisions section into finalized decisions and unresolved implementation details. |
 | v0.6 | December 15, 2026 | Resolved the roster number check. Finalized the first-release roster distribution: 15 single-element creatures (Ember 3, Tide 3, Bloom 3, Terra 2, Zephyr 2, Aether 2) and 3 dual-element creatures (Ember + Zephyr, Tide + Aether, Bloom + Terra). Removed the mismatch warning. |
+| v0.7 | December 15, 2026 | Documented the first complete creature design: Cindrel, a single-element Ember fox-like quadruped of medium-small size with an agile attacker combat role. Added the approved appearance, personality traits, Ember Dash combat ability, and Ignite exploration ability. Added recommended behavior, bonding, recruitment, rarity, and animation details. Updated the roster, collection, elemental system, abilities, exploration, combat, scope, open decisions, and version history. |
